@@ -40,7 +40,9 @@ export function Sidebar() {
     setActiveModal,
     currentUser,
     logoutUser,
-    setCurrentUser
+    setCurrentUser,
+    isTemporaryMode,
+    toggleTemporaryMode
   } = useMeenaStore();
 
   const [activeMenuId, setActiveMenuId] = useState<string | null>(null);
@@ -106,7 +108,14 @@ export function Sidebar() {
         {/* Header Section */}
         <div className="p-3.5 flex items-center justify-between border-b border-[#E7DFD7]/60 dark:border-[#382F34]/60">
           {isSidebarOpen ? (
-            <div className="flex items-center gap-2.5">
+            <div
+              onClick={() => {
+                setActiveConversationId(null);
+                if (isTemporaryMode) toggleTemporaryMode(false);
+              }}
+              className="flex items-center gap-2.5 cursor-pointer hover:opacity-85 transition"
+              title="Return to Landing Page"
+            >
               <div className="w-8 h-8 rounded-xl bg-accent-100 dark:bg-accent-500/20 flex items-center justify-center text-accent-500 font-bold text-sm tracking-wide shadow-sm">
                 M
               </div>
@@ -121,9 +130,12 @@ export function Sidebar() {
             </div>
           ) : (
             <button
-              onClick={toggleSidebar}
+              onClick={() => {
+                setActiveConversationId(null);
+                if (isTemporaryMode) toggleTemporaryMode(false);
+              }}
               className="w-10 h-10 rounded-xl bg-accent-100 dark:bg-accent-500/20 flex items-center justify-center text-accent-500 font-bold text-base mx-auto hover:opacity-85 transition"
-              title="Expand Sidebar"
+              title="Return to Landing Page"
             >
               M
             </button>
@@ -143,7 +155,10 @@ export function Sidebar() {
         {/* Action Buttons */}
         <div className="p-3 space-y-2">
           <button
-            onClick={() => createNewConversation()}
+            onClick={() => {
+              setActiveConversationId(null);
+              if (isTemporaryMode) toggleTemporaryMode(false);
+            }}
             className={`
               w-full flex items-center justify-center gap-2 py-2.5 px-3
               bg-accent-500 hover:bg-accent-600 text-white

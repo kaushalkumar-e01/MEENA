@@ -102,7 +102,9 @@ def run_pretraining(
         device=device,
         mixed_precision=mixed_precision,
         checkpoint_dir=checkpoint_dir,
-        max_train_batches=max_train_batches
+        max_train_batches=max_train_batches,
+        max_val_batches=10,
+        log_interval=5
     )
 
     trainer = MeenaTrainer(

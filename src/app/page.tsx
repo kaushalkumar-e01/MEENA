@@ -5,6 +5,7 @@ import { Sidebar } from '@/components/chat/Sidebar';
 import { ChatHeader } from '@/components/chat/ChatHeader';
 import { MessageBubble } from '@/components/chat/MessageBubble';
 import { Composer } from '@/components/chat/Composer';
+import { LandingScreen } from '@/components/chat/LandingScreen';
 import { SettingsModal } from '@/components/modals/SettingsModal';
 import { ShareModal } from '@/components/modals/ShareModal';
 import { ProfileModal } from '@/components/modals/ProfileModal';
@@ -13,7 +14,7 @@ import { AuthModal } from '@/components/modals/AuthModal';
 import { useMeenaStore } from '@/stores/meenaStore';
 import { authService } from '@/lib/auth';
 import { Message } from '@/types';
-import { Sparkles, Compass, HeartHandshake, BookOpen, ShieldAlert } from 'lucide-react';
+import { ShieldAlert } from 'lucide-react';
 
 export default function Home() {
   const {
@@ -22,6 +23,7 @@ export default function Home() {
     messages,
     addMessage,
     updateLastMessage,
+    createNewConversation,
     activeModal,
     setActiveModal,
     preferences,
@@ -53,6 +55,8 @@ export default function Home() {
     ? temporaryMessages
     : (activeConversationId ? (messages[activeConversationId] || []) : []);
 
+  const isLandingScreen = !isTemporaryMode && (!activeConversationId || activeMessages.length === 0);
+
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   };
@@ -62,7 +66,14 @@ export default function Home() {
   }, [activeMessages]);
 
   const handleSendMessage = async (text: string, attachments: File[]) => {
-    if (isGenerating) return;
+    if (isGenerating || (!text.trim() && attachments.length === 0)) return;
+
+    let targetConvId = activeConversationId;
+    if (!isTemporaryMode && !targetConvId) {
+      const trimmed = text.trim();
+      const generatedTitle = trimmed.length > 36 ? trimmed.substring(0, 36).trim() + '...' : trimmed;
+      targetConvId = createNewConversation(generatedTitle || 'New Conversation');
+    }
 
     // 1. Construct user message
     const userMessage: Message = {
@@ -74,8 +85,8 @@ export default function Home() {
 
     if (isTemporaryMode) {
       addTemporaryMessage(userMessage);
-    } else if (activeConversationId) {
-      addMessage(activeConversationId, userMessage);
+    } else if (targetConvId) {
+      addMessage(targetConvId, userMessage);
     }
 
     // 2. Add assistant placeholder for token streaming
@@ -90,8 +101,8 @@ export default function Home() {
 
     if (isTemporaryMode) {
       addTemporaryMessage(assistantPlaceholder);
-    } else if (activeConversationId) {
-      addMessage(activeConversationId, assistantPlaceholder);
+    } else if (targetConvId) {
+      addMessage(targetConvId, assistantPlaceholder);
     }
 
     setIsGenerating(true);
@@ -101,7 +112,7 @@ export default function Home() {
       abortControllerRef.current = new AbortController();
       const currentStreamHistory = isTemporaryMode
         ? [...temporaryMessages, userMessage]
-        : [...(activeConversationId ? (messages[activeConversationId] || []) : []), userMessage];
+        : [...(targetConvId && messages[targetConvId] ? messages[targetConvId] : []), userMessage];
 
       const res = await fetch('/api/chat', {
         method: 'POST',
@@ -144,8 +155,8 @@ export default function Home() {
                   accumulatedText += parsed.text;
                   if (isTemporaryMode) {
                     updateLastTemporaryMessage(accumulatedText, true);
-                  } else if (activeConversationId) {
-                    updateLastMessage(activeConversationId, accumulatedText, true);
+                  } else if (targetConvId) {
+                    updateLastMessage(targetConvId, accumulatedText, true);
                   }
                 }
               } catch (e) {
@@ -159,8 +170,8 @@ export default function Home() {
       // Mark generation as finished
       if (isTemporaryMode) {
         updateLastTemporaryMessage(accumulatedText, false);
-      } else if (activeConversationId) {
-        updateLastMessage(activeConversationId, accumulatedText, false);
+      } else if (targetConvId) {
+        updateLastMessage(targetConvId, accumulatedText, false);
       }
     } catch (err: any) {
       if (err.name === 'AbortError') {
@@ -169,8 +180,8 @@ export default function Home() {
         const fallbackErr = "I encountered a brief disruption connecting to my reasoning engine. Please try sending your message again.";
         if (isTemporaryMode) {
           updateLastTemporaryMessage(fallbackErr, false);
-        } else if (activeConversationId) {
-          updateLastMessage(activeConversationId, fallbackErr, false);
+        } else if (targetConvId) {
+          updateLastMessage(targetConvId, fallbackErr, false);
         }
       }
     } finally {
@@ -194,8 +205,6 @@ export default function Home() {
     }
   };
 
-  const firstName = currentUser?.name ? currentUser.name.split(' ')[0] : 'there';
-
   return (
     <div className="flex h-screen w-screen overflow-hidden bg-[#FAF7F2] dark:bg-[#161214] text-[#2A2325] dark:text-[#F5ECEF]">
       {/* Collapsible Left Navigation Sidebar */}
@@ -214,77 +223,36 @@ export default function Home() {
           </div>
         )}
 
-        {/* Conversation Message Canvas */}
-        <div className="flex-1 overflow-y-auto px-4 py-6">
-          <div className="max-w-3xl mx-auto">
-            {activeMessages.length === 0 ? (
-              /* Simple, friendly, human welcome screen with dynamic name */
-              <div className="h-[60vh] flex flex-col items-center justify-center text-center space-y-4 px-4 select-none animate-in fade-in duration-300">
-                <div className="w-12 h-12 rounded-2xl bg-accent-100 dark:bg-accent-500/20 text-accent-500 flex items-center justify-center shadow-sm font-bold text-xl">
-                  M
-                </div>
-                <div className="space-y-1">
-                  <h2 className="text-xl font-semibold text-text-primary-light dark:text-text-primary-dark">
-                    {isTemporaryMode
-                      ? `Temporary Chat Session`
-                      : `Hey ${firstName}! What would you like to talk about today?`}
-                  </h2>
-                  <p className="text-xs text-text-muted-light dark:text-text-muted-dark max-w-sm">
-                    {isTemporaryMode
-                      ? "Ask questions or explore ideas with zero persistence or memory tracking."
-                      : "Ask questions, practice languages, explore code, or share what's on your mind."}
-                  </p>
-                </div>
-
-                {/* Quick Prompts */}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 w-full max-w-md pt-4 text-xs">
-                  <button
-                    onClick={() => handleSendMessage("Hey! What are some great foreign language practice strategies?", [])}
-                    className="p-3 bg-white dark:bg-[#1F191C] border border-[#E7DFD7] dark:border-[#382F34] hover:border-accent-400 rounded-xl text-left transition shadow-sm space-y-1"
-                  >
-                    <BookOpen className="w-4 h-4 text-accent-500" />
-                    <p className="font-medium">Language Practice</p>
-                    <p className="text-[10px] text-text-muted-light">Practice conversational French, Spanish, or Hindi.</p>
-                  </button>
-
-                  <button
-                    onClick={() => handleSendMessage("I need help reframing a challenging conversation at work.", [])}
-                    className="p-3 bg-white dark:bg-[#1F191C] border border-[#E7DFD7] dark:border-[#382F34] hover:border-accent-400 rounded-xl text-left transition shadow-sm space-y-1"
-                  >
-                    <HeartHandshake className="w-4 h-4 text-accent-500" />
-                    <p className="font-medium">Mindful Reframing</p>
-                    <p className="text-[10px] text-text-muted-light">Navigate difficult interpersonal situations.</p>
-                  </button>
-
-                  <button
-                    onClick={() => handleSendMessage("What is Python and why is it so widely used in AI?", [])}
-                    className="p-3 bg-white dark:bg-[#1F191C] border border-[#E7DFD7] dark:border-[#382F34] hover:border-accent-400 rounded-xl text-left transition shadow-sm space-y-1"
-                  >
-                    <Compass className="w-4 h-4 text-accent-500" />
-                    <p className="font-medium">Technical Learning</p>
-                    <p className="text-[10px] text-text-muted-light">Explore programming, algorithms, and machine learning.</p>
-                  </button>
-                </div>
+        {/* Main Workspace Body: Landing Screen or Conversation Canvas */}
+        {isLandingScreen ? (
+          <LandingScreen
+            onSendMessage={handleSendMessage}
+            isGenerating={isGenerating}
+          />
+        ) : (
+          <>
+            {/* Conversation Message Canvas */}
+            <div className="flex-1 overflow-y-auto px-4 py-6">
+              <div className="max-w-3xl mx-auto">
+                {activeMessages.map((msg) => (
+                  <MessageBubble
+                    key={msg.id}
+                    message={msg}
+                    onRegenerate={msg.role === 'assistant' ? handleRegenerate : undefined}
+                  />
+                ))}
+                <div ref={messagesEndRef} />
               </div>
-            ) : (
-              activeMessages.map((msg) => (
-                <MessageBubble
-                  key={msg.id}
-                  message={msg}
-                  onRegenerate={msg.role === 'assistant' ? handleRegenerate : undefined}
-                />
-              ))
-            )}
-            <div ref={messagesEndRef} />
-          </div>
-        </div>
+            </div>
 
-        {/* Fixed Message Composer */}
-        <Composer
-          onSendMessage={handleSendMessage}
-          isGenerating={isGenerating}
-          onStopGenerating={handleStopGenerating}
-        />
+            {/* Fixed Message Composer */}
+            <Composer
+              onSendMessage={handleSendMessage}
+              isGenerating={isGenerating}
+              onStopGenerating={handleStopGenerating}
+            />
+          </>
+        )}
       </main>
 
       {/* Modals & Dialogs */}
@@ -295,7 +263,7 @@ export default function Home() {
           setActiveModal(null);
         }}
         onClose={() => {
-          if (currentUser) setActiveModal(null);
+          setActiveModal(null);
         }}
       />
       <SettingsModal

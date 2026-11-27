@@ -1,0 +1,41 @@
+{
+  "dataset": "DailyDialog + MEENA Curated Combined",
+  "model_architecture": "1 Encoder + 13 Decoder Evolved Transformer",
+  "parameters": 4957952,
+  "epochs_completed": 3,
+  "total_training_duration_seconds": 798.06,
+  "initial_baseline_val_loss": 7.9305,
+  "final_best_val_loss": 6.7732,
+  "final_val_perplexity": 874.12,
+  "final_val_token_accuracy": 8.53,
+  "best_checkpoint_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\checkpoints\\checkpoint_dailydialog_retrained.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.5786,
+      "val_loss": 7.2322,
+      "val_perplexity": 1383.29,
+      "val_token_accuracy": 8.53,
+      "duration_seconds": 354.2,
+      "lr": 0.00021666666666666668
+    },
+    {
+      "epoch": 2,
+      "train_loss": 7.3301,
+      "val_loss": 6.9249,
+      "val_perplexity": 1017.34,
+      "val_token_accuracy": 7.69,
+      "duration_seconds": 276.8,
+      "lr": 0.00024640334028639506
+    },
+    {
+      "epoch": 3,
+      "train_loss": 7.1716,
+      "val_loss": 6.7732,
+      "val_perplexity": 874.12,
+      "val_token_accuracy": 8.53,
+      "duration_seconds": 165.2,
+      "lr": 0.0002325186434869207
+    }
+  ]
+}

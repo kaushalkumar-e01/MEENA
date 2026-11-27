@@ -1,0 +1,386 @@
+{
+  "total_single_turn_tested": 30,
+  "total_multi_turn_tested": 5,
+  "all_succeeded": true,
+  "none_empty": true,
+  "avg_latency_s": 1.27,
+  "single_turn_results": [
+    {
+      "index": 1,
+      "category": "Greetings",
+      "prompt": "Hello! How are you doing today?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 6,
+      "response": ", the, and,a",
+      "latency_s": 0.347,
+      "is_repetitive": false
+    },
+    {
+      "index": 2,
+      "category": "Greetings",
+      "prompt": "Good morning MEENA!",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 8,
+      "response": "The., and to, it is",
+      "latency_s": 0.296,
+      "is_repetitive": false
+    },
+    {
+      "index": 3,
+      "category": "Greetings",
+      "prompt": "Hey there! Nice to meet you.",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 9,
+      "response": ", the it!. you of your,",
+      "latency_s": 7.592,
+      "is_repetitive": false
+    },
+    {
+      "index": 4,
+      "category": "Everyday Conversation",
+      "prompt": "What do you like to do on a sunny afternoon?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 15,
+      "response": "., to and you you, of on it of in an youred",
+      "latency_s": 19.831,
+      "is_repetitive": false
+    },
+    {
+      "index": 5,
+      "category": "Everyday Conversation",
+      "prompt": "How was your day so far?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 8,
+      "response": "An. of, the a and",
+      "latency_s": 2.295,
+      "is_repetitive": false
+    },
+    {
+      "index": 6,
+      "category": "Everyday Conversation",
+      "prompt": "Do you have any suggestions for a healthy morning routine?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": "Of., in an",
+      "latency_s": 1.506,
+      "is_repetitive": false
+    },
+    {
+      "index": 7,
+      "category": "General Knowledge",
+      "prompt": "What is the capital of France?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": ", and the you to",
+      "latency_s": 1.451,
+      "is_repetitive": false
+    },
+    {
+      "index": 8,
+      "category": "General Knowledge",
+      "prompt": "How many continents are there on Earth?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 4,
+      "response": ", of your,",
+      "latency_s": 0.297,
+      "is_repetitive": false
+    },
+    {
+      "index": 9,
+      "category": "General Knowledge",
+      "prompt": "Who wrote Romeo and Juliet?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 7,
+      "response": ".,! to an. and",
+      "latency_s": 0.26,
+      "is_repetitive": false
+    },
+    {
+      "index": 10,
+      "category": "Computer Science",
+      "prompt": "What is artificial intelligence?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 8,
+      "response": ", a to you. the. in",
+      "latency_s": 0.285,
+      "is_repetitive": false
+    },
+    {
+      "index": 11,
+      "category": "Computer Science",
+      "prompt": "Explain Python programming in simple terms.",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 4,
+      "response": ". of,",
+      "latency_s": 0.169,
+      "is_repetitive": false
+    },
+    {
+      "index": 12,
+      "category": "Computer Science",
+      "prompt": "What is the difference between AI and machine learning?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": ". to of a,",
+      "latency_s": 0.205,
+      "is_repetitive": false
+    },
+    {
+      "index": 13,
+      "category": "Science & Education",
+      "prompt": "Tell me something interesting about science.",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 10,
+      "response": ", and. and to-, anQh are",
+      "latency_s": 0.313,
+      "is_repetitive": false
+    },
+    {
+      "index": 14,
+      "category": "Science & Education",
+      "prompt": "Why is the sky blue?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": ",- and it.",
+      "latency_s": 0.164,
+      "is_repetitive": false
+    },
+    {
+      "index": 15,
+      "category": "Science & Education",
+      "prompt": "How do plants make their food using photosynthesis?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 7,
+      "response": "And a, your.ing to",
+      "latency_s": 0.214,
+      "is_repetitive": false
+    },
+    {
+      "index": 16,
+      "category": "Simple Reasoning",
+      "prompt": "If I have three apples and eat one, how many are left?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 7,
+      "response": ".a. is,ing you",
+      "latency_s": 0.177,
+      "is_repetitive": false
+    },
+    {
+      "index": 17,
+      "category": "Simple Reasoning",
+      "prompt": "Which is heavier: a kilogram of feathers or a kilogram of steel?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 9,
+      "response": ", and with your. an ofing the",
+      "latency_s": 0.228,
+      "is_repetitive": false
+    },
+    {
+      "index": 18,
+      "category": "Simple Reasoning",
+      "prompt": "If today is Tuesday, what day will it be in two days?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": ", and of you and",
+      "latency_s": 0.133,
+      "is_repetitive": false
+    },
+    {
+      "index": 19,
+      "category": "Emotional Conversation",
+      "prompt": "I'm feeling really stressed and overwhelmed with work right now.",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 4,
+      "response": "You is,.",
+      "latency_s": 0.13,
+      "is_repetitive": false
+    },
+    {
+      "index": 20,
+      "category": "Emotional Conversation",
+      "prompt": "I feel lonely today and don't know who to talk to.",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 4,
+      "response": "And to,a",
+      "latency_s": 0.125,
+      "is_repetitive": false
+    },
+    {
+      "index": 21,
+      "category": "Emotional Conversation",
+      "prompt": "I made a big mistake today and feel terrible about it.",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 10,
+      "response": "A, and. to,.ing. with",
+      "latency_s": 0.236,
+      "is_repetitive": false
+    },
+    {
+      "index": 22,
+      "category": "Follow-up / Learning",
+      "prompt": "Can you help me learn English practice?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": "A the,.,",
+      "latency_s": 0.128,
+      "is_repetitive": false
+    },
+    {
+      "index": 23,
+      "category": "Follow-up / Learning",
+      "prompt": "What are some good ways to practice active listening?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 6,
+      "response": "Of,!.,.",
+      "latency_s": 0.153,
+      "is_repetitive": false
+    },
+    {
+      "index": 24,
+      "category": "Follow-up / Learning",
+      "prompt": "How can I stop procrastinating on difficult tasks?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 6,
+      "response": "To, the-. to",
+      "latency_s": 0.156,
+      "is_repetitive": false
+    },
+    {
+      "index": 25,
+      "category": "Ambiguous / Incomplete",
+      "prompt": "It happened again...",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 5,
+      "response": "., of! you",
+      "latency_s": 0.13,
+      "is_repetitive": false
+    },
+    {
+      "index": 26,
+      "category": "Ambiguous / Incomplete",
+      "prompt": "Wait, what?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 17,
+      "response": "You, in a the. of. an the and or it to is It",
+      "latency_s": 0.413,
+      "is_repetitive": false
+    },
+    {
+      "index": 27,
+      "category": "Ambiguous / Incomplete",
+      "prompt": "Sometimes I just think...",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 8,
+      "response": ", a your and an it.,",
+      "latency_s": 0.203,
+      "is_repetitive": false
+    },
+    {
+      "index": 28,
+      "category": "Unknown / Edge Questions",
+      "prompt": "What did I ask you previously?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 4,
+      "response": ",. youing",
+      "latency_s": 0.138,
+      "is_repetitive": false
+    },
+    {
+      "index": 29,
+      "category": "Unknown / Edge Questions",
+      "prompt": "What will happen in the year 3050?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 11,
+      "response": ".,a,. you the. asing to",
+      "latency_s": 0.316,
+      "is_repetitive": false
+    },
+    {
+      "index": 30,
+      "category": "Unknown / Edge Questions",
+      "prompt": "Do unicorns prefer chocolate or vanilla?",
+      "succeeded": true,
+      "is_empty": false,
+      "tokens_generated": 9,
+      "response": ", a to. an of in is and",
+      "latency_s": 0.222,
+      "is_repetitive": false
+    }
+  ],
+  "multi_turn_results": [
+    {
+      "index": 1,
+      "topic": "Anxiety and Work",
+      "history_length": 2,
+      "final_prompt": "I have an important slide presentation to finish by 2 PM.",
+      "response": "An.,e a of. you, the",
+      "latency_s": 0.24,
+      "tokens_generated": 10
+    },
+    {
+      "index": 2,
+      "topic": "Language Practice",
+      "history_length": 2,
+      "final_prompt": "Je vais bien, merci! Il fait beau ce matin.",
+      "response": "And. the to is with, you",
+      "latency_s": 0.197,
+      "tokens_generated": 8
+    },
+    {
+      "index": 3,
+      "topic": "Coding Advice",
+      "history_length": 2,
+      "final_prompt": "I want to build a small web scraper.",
+      "response": "You of., can and to the you.",
+      "latency_s": 0.266,
+      "tokens_generated": 10
+    },
+    {
+      "index": 4,
+      "topic": "Habits & Focus",
+      "history_length": 2,
+      "final_prompt": "What should I do during the 5-minute break?",
+      "response": "Theing, to",
+      "latency_s": 0.319,
+      "tokens_generated": 4
+    },
+    {
+      "index": 5,
+      "topic": "Active Listening",
+      "history_length": 2,
+      "final_prompt": "Can you give me an example of how to reflect back?",
+      "response": ",. to in, and the you",
+      "latency_s": 0.424,
+      "tokens_generated": 8
+    }
+  ]
+}

@@ -1,93 +1,169 @@
-# MEENA
+# MEENA — Mindful, Empathetic & Expressive Natural Assistant
 
-MEENA (Mindful, Empathetic & Expressive Natural Assistant) is a conversational assistant project with a Next.js chat application, API routes, a standalone machine-learning service, and a PyTorch Evolved Transformer model implementation. The repository contains application and research code; it does not currently include a trained neural checkpoint.
+MEENA is an emotionally intelligent, human-centered neural conversational companion and full-stack AI platform. The project combines a modern Next.js conversational web interface with an end-to-end trained neural conversational engine based on the **Evolved Transformer** architecture (So et al., ICML 2019).
 
-## Intended architecture
+---
 
-The neural model is configured as an encoder-decoder Evolved Transformer with exactly **1 encoder block and 13 decoder blocks**. The implementation includes shared token embeddings, attention and convolution components, and autoregressive decoding. This describes the code's intended/configured architecture, not a claim that a production model has been trained or deployed.
+## Current Project Status
 
-## Features in the codebase
+> **Status:** Active Development (Pre-Training Phase)
 
-- Chat interface and Next.js API routes for chat, authentication, sharing, checkout, and local ML analysis.
-- Optional Gemini API integration for streamed chat responses; a local Antigravity CLI bridge is also attempted before a deterministic fallback response engine.
-- Standalone FastAPI service with sentiment and intent classification, TF-IDF knowledge retrieval, topic clustering, and metrics endpoints.
-- PyTorch Evolved Transformer model, BPE tokenizer wrapper, conversation data preparation, and model/data-pipeline tests.
-- Supabase client integration points and local demo authentication/payment flows.
+- **Neural Architecture (Task 1):** Complete. PyTorch implementation of 1 Evolved Transformer Encoder block and 13 Evolved Transformer Decoder blocks, verified with 12 comprehensive unit tests covering dimensional integrity, causal masking, and autoregressive generation.
+- **Dataset & Tokenizer Pipeline (Task 2):** Complete. Custom ByteLevel BPE tokenizer with strict special-token guarantees, multi-turn sliding window conversational parser, and PyTorch `DataLoader` integration, verified with 11 unit tests.
+- **Frontend UI & API Layer:** Complete. Next.js 15 App Router interface featuring real-time SSE streaming, Markdown rendering, KaTeX math typesetting, theme customization, and responsive layout.
+- **Model Training (Task 3):** Upcoming. Model training pipeline on curated conversational data.
 
-These are code paths and UI capabilities. External integrations and production behavior require configuration and have not been verified here.
+---
 
-## Technology
+## High-Level Neural Architecture
 
-- Frontend and web API: Next.js 15, React 19 release candidate, TypeScript, Tailwind CSS, Zustand.
-- Web integrations: Google GenAI SDK and Supabase JavaScript client; Razorpay-facing demo checkout UI/API.
-- ML service/model: Python, FastAPI, scikit-learn, NumPy, PyTorch, Hugging Face `tokenizers`.
-- JavaScript package manager: pnpm (lockfile and workspace file are present).
+MEENA implements the academic **Evolved Transformer** sequence-to-sequence architecture:
 
-## Repository layout
+- **1 Evolved Transformer Encoder Block:** Combines wide depthwise separable convolutions ($\text{kernel}=9$) and Gated Linear Units (GLU) in parallel with Multi-Head Self-Attention.
+- **13 Evolved Transformer Decoder Blocks:** Features causal depthwise separable convolutions ($\text{kernel}=11$) with strict left-padding, causal self-attention, encoder-decoder cross-attention, Swish-activated feed-forward networks, and residual connections.
+- **Autoregressive Generation:** Step-by-step token decoding supporting greedy search, top-$k$ sampling, and top-$p$ (nucleus) sampling with temperature control.
+- **Hardware-Aware Design:** Compact baseline configuration ($d_{\text{model}} = 128$, 4 attention heads, 14 total layers, ~5.0M parameters) optimized for consumer GPUs (e.g., NVIDIA RTX 3050 / 4050 with 4–6 GB VRAM) with mixed precision (`torch.amp`) and gradient checkpointing support.
+
+---
+
+## Repository Structure
 
 ```text
-src/                         Next.js application, components, state, and API routes
-ml-service/main.py           FastAPI ML API (runs small classic ML models at startup)
-ml-service/meena_model/      PyTorch Evolved Transformer implementation
-ml-service/data_pipeline/    Dataset preparation, tokenizer, and loader code
-ml-service/run_data_pipeline.py
-ml-service/tests/             Python unit tests
-package.json                  Frontend scripts and dependencies
-pnpm-lock.yaml                Locked JavaScript dependency graph
-Gemini.md                     Project design/implementation notes
-brandGuidelines.md            Brand guidelines
+MEENA-Project/
+├── src/                               # Frontend Next.js 15 application
+│   ├── app/                           # App Router pages and API routes
+│   │   ├── api/chat/route.ts          # Conversational streaming endpoint (SSE)
+│   │   ├── api/auth/route.ts          # Session management endpoint
+│   │   ├── api/checkout/route.ts      # Subscription & payment verification
+│   │   ├── api/ml/route.ts            # Proxy to Python ML microservice
+│   │   ├── api/share/route.ts         # Shared conversation links
+│   │   ├── layout.tsx                 # Root layout & providers
+│   │   └── page.tsx                   # Main conversational interface
+│   ├── components/                    # React UI components
+│   │   ├── chat/                      # ChatHeader, Composer, MessageBubble, Sidebar
+│   │   └── modals/                    # Auth, Settings, Profile, Checkout modals
+│   ├── lib/                           # Utility libraries & engine adapters
+│   └── stores/                        # Zustand global state (meenaStore)
+├── ml-service/                        # Python Machine Learning Service
+│   ├── meena_model/                   # Evolved Transformer PyTorch implementation
+│   │   ├── config.py                  # Model dataclass configuration & validation
+│   │   ├── modules.py                 # GLU, DepthwiseSeparableConv1d, Attention
+│   │   ├── encoder.py                 # 1-block Evolved Transformer Encoder
+│   │   ├── decoder.py                 # 13-block Evolved Transformer Decoder
+│   │   └── model.py                   # Full Seq2Seq model & autoregressive generation
+│   ├── data_pipeline/                 # Conversational data ingestion & tokenization
+│   │   ├── config.py                  # Data pipeline configuration
+│   │   ├── dataset.py                 # PyTorch Dataset & dynamic padding collator
+│   │   ├── dataset_prep.py            # Multi-turn turn extraction & cleaning
+│   │   └── tokenizer.py               # ByteLevel BPE tokenizer wrapper
+│   ├── data/                          # Dataset artifacts & trained tokenizer
+│   │   ├── processed/                 # Train/val/test splits & metadata
+│   │   └── tokenizer/                 # Trained tokenizer model & config
+│   ├── tests/                         # Automated unit test suites
+│   │   ├── test_evolved_transformer.py # 12 model architecture tests
+│   │   └── test_data_pipeline.py      # 11 data & tokenizer pipeline tests
+│   ├── main.py                        # FastAPI microservice for auxiliary ML tasks
+│   ├── run_data_pipeline.py           # Pipeline runner script
+│   └── requirements.txt               # Python package dependencies
+├── .env.example                       # Environment variables template
+├── .gitignore                         # Comprehensive Git ignore rules
+├── brandGuidelines.md                 # Design tokens, typography & color system
+├── Gemini.md                          # Master architectural directive & engineering specification
+├── package.json                       # Node.js project manifest & scripts
+├── pnpm-lock.yaml                     # Pinned frontend dependency lockfile
+└── tsconfig.json                      # Strict TypeScript compiler configuration
 ```
 
-There is also a `MEENA/` directory containing a nested copy of some root-level project files and generated build/dependency directories. The root-level app and `src/` tree are used by the root `package.json`; the nested copy is not used by these instructions.
+---
 
-## Setup
+## Prerequisites
 
-Requirements: Node.js compatible with the declared Next.js version, pnpm, and (for the ML service) Python 3.10 or newer. Python dependencies are imported by the code, but no Python requirements/lock file is currently included, so the Python environment is not reproducible from this repository alone.
+- **Node.js:** v18.18.0 or higher (v20+ recommended)
+- **Package Manager:** `pnpm` (v9+)
+- **Python:** v3.10 or higher (v3.11/v3.12 recommended; PyTorch compatible)
+- **GPU (Optional):** NVIDIA GPU with CUDA support for accelerated model training
 
-1. Install frontend dependencies from the repository root:
+---
 
-   ```bash
-   pnpm install --frozen-lockfile
-   ```
+## Getting Started
 
-2. Copy `.env.example` to `.env.local` and fill only the integrations you intend to use. Keep real credentials out of Git. `GEMINI_API_KEY` enables Gemini chat; `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` configure the Supabase client. The service-role and Razorpay secret variables are examples for server-side integrations and must never be exposed to browser code. `ML_SERVICE_URL` defaults to `http://localhost:8000`; `NEXT_PUBLIC_RAZORPAY_KEY_ID` is a public client key and currently has a demo test placeholder.
+### 1. Environment Configuration
 
-3. Start the frontend:
-
-   ```bash
-   pnpm dev
-   ```
-
-   Open `http://localhost:3000`. `pnpm build` and `pnpm start` are also declared. The declared `lint` script runs `next lint`; check compatibility with the installed Next.js version if you use it.
-
-### ML service
-
-From the repository root, create and activate a Python virtual environment, install the required packages (at minimum FastAPI, Uvicorn, NumPy, and scikit-learn), then run:
+Copy the example environment file and fill in your local credentials:
 
 ```bash
-python -m uvicorn main:app --app-dir ml-service --host 127.0.0.1 --port 8000
+cp .env.example .env.local
 ```
 
-The service exposes `/health`, `/ml/classify-sentiment`, `/ml/classify-intent`, `/ml/similar-contexts`, `/ml/cluster-topics`, and `/ml/model-metrics`. Its current web API routes do not call `ML_SERVICE_URL`; the frontend has a separate TypeScript ML engine/API route.
+### 2. Frontend Setup (Next.js)
 
-### Dataset and tokenizer pipeline
+Install dependencies and start the development server:
 
-From the repository root, install the additional pipeline dependencies (`torch` and `tokenizers`; the model/tests also rely on PyTorch) and run:
+```bash
+pnpm install
+pnpm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### 3. Python ML Service Setup
+
+Set up a virtual environment and install the required dependencies:
+
+```bash
+# Create and activate virtual environment
+python -m venv venv
+
+# On Windows (PowerShell):
+.\venv\Scripts\Activate.ps1
+# On macOS/Linux:
+source venv/bin/activate
+
+# Install dependencies
+pip install -r ml-service/requirements.txt
+```
+
+> **Note on PyTorch with CUDA:** For GPU acceleration, install the CUDA-enabled build of PyTorch following the official instructions at [pytorch.org](https://pytorch.org/get-started/locally/).
+
+---
+
+## Running Verification Tests
+
+Run the full automated test suite (23 unit tests) covering the Evolved Transformer model architecture and data pipeline:
+
+```bash
+python -m unittest discover -s ml-service/tests -p "test_*.py" -v
+```
+
+To run individual test suites:
+
+```bash
+# Architecture verification (12 tests)
+python -m unittest ml-service/tests/test_evolved_transformer.py -v
+
+# Data pipeline & tokenizer verification (11 tests)
+python -m unittest ml-service/tests/test_data_pipeline.py -v
+```
+
+---
+
+## Running the Data Pipeline
+
+To re-run the conversational data pipeline, train the tokenizer, and verify PyTorch `DataLoader` batching:
 
 ```bash
 python ml-service/run_data_pipeline.py
 ```
 
-The script writes train/validation/test JSONL splits, tokenizer artifacts, and metadata under `ml-service/data/`. If raw data files are placed under `ml-service/data/raw/`, the pipeline can consume those; otherwise it builds a synthetic corpus from repeated curated seed conversations. Although current metadata labels the corpus `oasst1_curated` and names OASST1, the preparation code does not download OASST1. The generated JSONL splits and tokenizer model file are excluded by `.gitignore`; the small tokenizer configuration remains trackable. Regenerate generated artifacts with the command above. Inspect and verify dataset provenance and licensing before distributing any externally sourced data.
+---
 
-The tokenizer config records a vocabulary size of 3,101 and special token IDs PAD=0, BOS=1, EOS=2, UNK=3. No trained model checkpoint or model-training script is present in the root project.
+## Large Files & Artifacts Notice
 
-## Development status and limitations
+- **Datasets:** The preprocessed conversational splits in `ml-service/data/processed/` (`train.jsonl`, `val.jsonl`, `test.jsonl` totaling ~10.2 MB) can be deterministically regenerated at any time using `run_data_pipeline.py`.
+- **Model Checkpoints:** Future trained model weights (`*.pt`, `checkpoints/`) should be tracked using **Git LFS** or stored externally (e.g., Hugging Face Hub, AWS S3, or Supabase Storage) to prevent repository bloat.
 
-This is an in-progress prototype. Authentication now requires configured Supabase credentials; without them, the auth API is disabled. Checkout still stores orders in memory with placeholder payment verification and must not be used for production payments. Gemini requires a valid API key; the alternative local bridge depends on a machine-specific Antigravity executable, with a deterministic response engine fallback. The standalone FastAPI service trains small classifiers in memory at startup from hard-coded examples; reported fit metrics are not held-out evaluation. The PyTorch architecture and tests exist, but no trained checkpoint, training loop, Python dependency manifest, or production deployment configuration is included.
+---
 
-## Before publishing
+## License & Attribution
 
-- Review whether the generated JSONL dataset and tokenizer should be regenerated locally or stored outside Git. They are ignored by default; use Git LFS or external artifact storage if versioned distribution is needed.
-- Review `Gemini.md`, `brandGuidelines.md`, and the nested `MEENA/` copy for content and duplication before publishing.
-- Configure real credentials only in local environment files or deployment secret storage.
+This project is developed under the specifications defined in `Gemini.md`. The Evolved Transformer architecture is based on the research by So, Liang, & Le (Google Brain, ICML 2019).

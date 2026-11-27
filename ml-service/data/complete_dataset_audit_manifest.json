@@ -1,0 +1,389 @@
+{
+  "file_count": 6,
+  "pretraining": {
+    "train": {
+      "file_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\pretraining\\train.jsonl",
+      "file_size_bytes": 3033185,
+      "total_records": 3848,
+      "total_conversations": 2504,
+      "unique_contexts": 2099,
+      "unique_responses": 3209,
+      "duplicate_records": 638,
+      "empty_records": 0,
+      "invalid_records": 0,
+      "avg_conv_length_turns": 1.54,
+      "min_conv_length_turns": 1,
+      "max_conv_length_turns": 3,
+      "avg_context_words": 49.46,
+      "avg_response_words": 66.1,
+      "total_context_tokens": 290401,
+      "total_response_tokens": 414521,
+      "total_tokens": 704922,
+      "language_distribution": {
+        "English": {
+          "count": 3837,
+          "pct": 99.71
+        },
+        "German": {
+          "count": 8,
+          "pct": 0.21
+        },
+        "Spanish": {
+          "count": 3,
+          "pct": 0.08
+        }
+      },
+      "language_samples": {
+        "English": [
+          [
+            "User: I want to start doing astrophotography as a hobby, any suggestions what co",
+            "Getting started in astrophotography can seem daunting, but with some patience an"
+          ],
+          [
+            "User: I want to start doing astrophotography as a hobby, any suggestions what co",
+            "Here is a basic deep-sky astrophotography equipment setup typically includes an "
+          ],
+          [
+            "User: I want to start doing astrophotography as a hobby, any suggestions what co",
+            "buy a telescope\ngo to the planetarium\nbuy a specificaly designed star catching c"
+          ]
+        ],
+        "German": [
+          [
+            "User: Wie aktualisiere ich PHP 7.2 in einem Bitnami Wordpress Stack?",
+            "Um PHP 7.2 in einem Bitnami Wordpress Stack zu aktualisieren, müssen Sie zunächs"
+          ],
+          [
+            "User: Wie aktualisiere ich PHP 7.2 in einem Bitnami Wordpress Stack?",
+            "I'm sorry, I am not able to understand German.\nPlease try to formulate your ques"
+          ],
+          [
+            "User: Wie aktualisiere ich PHP 7.2 in einem Bitnami Wordpress Stack?",
+            "I'm sorry, I am not able to understand German.\nPlease try to formulate your ques"
+          ]
+        ],
+        "Spanish": [
+          [
+            "User: Act as a Spanish teacher. We will have an open conversation. I will send y",
+            "¿A qué distancia está el Parque de El Retiro de ILUNION Alcalá Norte (mi hotel),"
+          ],
+          [
+            "User: Act as a Spanish teacher. We will have an open conversation. I will send y",
+            "¿A qué distancia está el Parque de El Retiro de ILUNION Alcalá Norte (mi hotel),"
+          ],
+          [
+            "User: How do I say: How far is El Retiro Park from ILUNION Alcalá Norte (my hote",
+            "¿A qué distancia está el Parque de El Retiro de ILUNION Alcalá Norte (mi hotel),"
+          ]
+        ]
+      }
+    },
+    "val": {
+      "file_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\pretraining\\val.jsonl",
+      "file_size_bytes": 299534,
+      "total_records": 366,
+      "total_conversations": 229,
+      "unique_contexts": 204,
+      "unique_responses": 311,
+      "duplicate_records": 55,
+      "empty_records": 0,
+      "invalid_records": 0,
+      "avg_conv_length_turns": 1.6,
+      "min_conv_length_turns": 1,
+      "max_conv_length_turns": 3,
+      "avg_context_words": 54.5,
+      "avg_response_words": 70.14,
+      "total_context_tokens": 31108,
+      "total_response_tokens": 41678,
+      "total_tokens": 72786,
+      "language_distribution": {
+        "English": {
+          "count": 366,
+          "pct": 100.0
+        }
+      },
+      "language_samples": {
+        "English": [
+          [
+            "User: Can you simplify this python condition?\nelif a[1] == str(3) or a[1] == str",
+            "Sure, here's a simpler way to express that same condition:\n```python\nelif a[1] i"
+          ],
+          [
+            "User: Can you simplify this python condition?\nelif a[1] == str(3) or a[1] == str",
+            "Yes, you can modify the condition to check for integers as well as strings by us"
+          ],
+          [
+            "User: Can you simplify this python condition?\nelif a[1] == str(3) or a[1] == str",
+            "Sure, here's a simpler way to express that same condition:\n```python\nelif a[1] i"
+          ]
+        ]
+      }
+    },
+    "test": {
+      "file_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\pretraining\\test.jsonl",
+      "file_size_bytes": 227513,
+      "total_records": 303,
+      "total_conversations": 198,
+      "unique_contexts": 171,
+      "unique_responses": 257,
+      "duplicate_records": 46,
+      "empty_records": 0,
+      "invalid_records": 0,
+      "avg_conv_length_turns": 1.53,
+      "min_conv_length_turns": 1,
+      "max_conv_length_turns": 3,
+      "avg_context_words": 48.44,
+      "avg_response_words": 64.0,
+      "total_context_tokens": 22205,
+      "total_response_tokens": 30507,
+      "total_tokens": 52712,
+      "language_distribution": {
+        "English": {
+          "count": 303,
+          "pct": 100.0
+        }
+      },
+      "language_samples": {
+        "English": [
+          [
+            "User: Can you explain contrastive learning in machine learning in simple terms f",
+            "In contrastive learning, a model gets both positive and negative samples as an i"
+          ],
+          [
+            "User: Is it normal to have a dark ring around the iris of my eye?",
+            "A dark ring around the iris of the eye is known as a limbal ring, and it is gene"
+          ],
+          [
+            "User: Is it normal to have a dark ring around the iris of my eye?\nMEENA: A dark ",
+            "There are no known illnesses specifically related to having a limbal ring. Howev"
+          ]
+        ]
+      }
+    },
+    "leakage": {
+      "val_conv_id_leakage": 0,
+      "test_conv_id_leakage": 0,
+      "val_response_leakage": 0,
+      "test_response_leakage": 0
+    }
+  },
+  "curated": {
+    "train": {
+      "file_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\processed\\train.jsonl",
+      "file_size_bytes": 101138,
+      "total_records": 203,
+      "total_conversations": 100,
+      "unique_contexts": 203,
+      "unique_responses": 203,
+      "duplicate_records": 0,
+      "empty_records": 0,
+      "invalid_records": 0,
+      "avg_conv_length_turns": 2.03,
+      "min_conv_length_turns": 2,
+      "max_conv_length_turns": 3,
+      "avg_context_words": 33.2,
+      "avg_response_words": 30.34,
+      "total_context_tokens": 11012,
+      "total_response_tokens": 10286,
+      "total_tokens": 21298,
+      "language_distribution": {
+        "English": {
+          "count": 188,
+          "pct": 92.61
+        },
+        "Spanish": {
+          "count": 5,
+          "pct": 2.46
+        },
+        "French": {
+          "count": 6,
+          "pct": 2.96
+        },
+        "Hindi": {
+          "count": 2,
+          "pct": 0.99
+        },
+        "German": {
+          "count": 2,
+          "pct": 0.99
+        }
+      },
+      "language_samples": {
+        "English": [
+          [
+            "User: A coworker took credit for my idea during our meeting and I am furious.",
+            "Your anger is completely justified. Having your hard work claimed by someone els"
+          ],
+          [
+            "User: A coworker took credit for my idea during our meeting and I am furious.\nME",
+            "Address it calmly and factually with your coworker in private. You might say: 'D"
+          ],
+          [
+            "User: What is the Socratic method of dialogue?",
+            "The Socratic method is a cooperative conversational technique where one asks pro"
+          ]
+        ],
+        "Spanish": [
+          [
+            "User: ¡Hola! ¿Podemos hablar un poco en español?",
+            "¡Hola! Claro que sí, con mucho gusto. ¿Cómo estás hoy y cómo va tu día?"
+          ],
+          [
+            "User: ¡Hola! ¿Podemos hablar un poco en español?\nMEENA: ¡Hola! Claro que sí, con",
+            "¡Qué bien! Descansar después de una jornada de trabajo es fundamental. ¿Tienes a"
+          ],
+          [
+            "User: Estoy bien, descansando en casa después de trabajar.\nMEENA: ¡Qué bien! Des",
+            "¡Qué excelente combinación! La cocina y la buena música son perfectas para desco"
+          ]
+        ],
+        "French": [
+          [
+            "User: Excusez-moi, où se trouve la gare la plus proche s'il vous plaît?\nMEENA: L",
+            "Je vous en prie! Bonne journée et bon voyage!"
+          ],
+          [
+            "User: Comment commander un café poliment en français?",
+            "Vous pouvez dire: 'Bonjour! Je voudrais un café s'il vous plaît.' Le conditionne"
+          ],
+          [
+            "User: Comment commander un café poliment en français?\nMEENA: Vous pouvez dire: '",
+            "Pour demander l'addition, dites simplement: 'L'addition, s'il vous plaît.' Vous "
+          ]
+        ],
+        "Hindi": [
+          [
+            "User: Can you teach me how to say 'Thank you very much' in Hindi?\nMEENA: In Hind",
+            "They will warmly reply: 'Aapka swaagat hai' (आपका स्वागत है - You are welcome) o"
+          ],
+          [
+            "User: How do people greet each other politely in Hindi?\nMEENA: In Hindi, the mos",
+            "To a male, you ask: 'Aap kaise hain?' (आप कैसे हैं?). To a female, you ask: 'Aap"
+          ]
+        ],
+        "German": [
+          [
+            "User: Entschuldigung, wissen Sie, wo ich ein gutes Café finden kann?",
+            "Ja, gleich um die Ecke in der Bäckerstraße gibt es ein sehr gemütliches Café mit"
+          ],
+          [
+            "User: Entschuldigung, wissen Sie, wo ich ein gutes Café finden kann?\nMEENA: Ja, ",
+            "Ja, es sind nur zwei Minuten zu Fuß. Viel Spaß beim Kaffeetrinken!"
+          ]
+        ]
+      }
+    },
+    "val": {
+      "file_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\processed\\val.jsonl",
+      "file_size_bytes": 12453,
+      "total_records": 24,
+      "total_conversations": 12,
+      "unique_contexts": 24,
+      "unique_responses": 24,
+      "duplicate_records": 0,
+      "empty_records": 0,
+      "invalid_records": 0,
+      "avg_conv_length_turns": 2.0,
+      "min_conv_length_turns": 2,
+      "max_conv_length_turns": 2,
+      "avg_context_words": 35.21,
+      "avg_response_words": 32.33,
+      "total_context_tokens": 1301,
+      "total_response_tokens": 1248,
+      "total_tokens": 2549,
+      "language_distribution": {
+        "English": {
+          "count": 24,
+          "pct": 100.0
+        }
+      },
+      "language_samples": {
+        "English": [
+          [
+            "User: I struggle to feel satisfied even after achieving big goals.",
+            "This is known as the 'arrival fallacy'-the belief that reaching a future milesto"
+          ],
+          [
+            "User: I struggle to feel satisfied even after achieving big goals.\nMEENA: This i",
+            "Celebrate small daily victories: a good conversation, solving a tricky bug, or f"
+          ],
+          [
+            "User: I have to make a tough decision between two job offers and feel stuck.",
+            "When two options are both viable, paralysis often comes from fearing you will pi"
+          ]
+        ]
+      }
+    },
+    "test": {
+      "file_path": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\processed\\test.jsonl",
+      "file_size_bytes": 12502,
+      "total_records": 27,
+      "total_conversations": 13,
+      "unique_contexts": 27,
+      "unique_responses": 27,
+      "duplicate_records": 0,
+      "empty_records": 0,
+      "invalid_records": 0,
+      "avg_conv_length_turns": 2.08,
+      "min_conv_length_turns": 2,
+      "max_conv_length_turns": 3,
+      "avg_context_words": 31.26,
+      "avg_response_words": 28.04,
+      "total_context_tokens": 1422,
+      "total_response_tokens": 1292,
+      "total_tokens": 2714,
+      "language_distribution": {
+        "English": {
+          "count": 25,
+          "pct": 92.59
+        },
+        "German": {
+          "count": 2,
+          "pct": 7.41
+        }
+      },
+      "language_samples": {
+        "English": [
+          [
+            "User: I feel emotionally drained after long social gatherings.",
+            "That is very common, especially for introverts. Social interaction consumes real"
+          ],
+          [
+            "User: I feel emotionally drained after long social gatherings.\nMEENA: That is ve",
+            "It varies for everyone. For some, an hour of quiet reading or listening to music"
+          ],
+          [
+            "User: Vorrei prenotare un tavolo per due persone per stasera, per favore.",
+            "Certamente! A che ora preferite venire e desiderate un tavolo all'interno o all'"
+          ]
+        ],
+        "German": [
+          [
+            "User: Can we practice basic conversational German?\nMEENA: Gerne! (With pleasure!",
+            "Sehr gut! Dein Satz ist absolut fehlerfrei. Welches Thema interessiert dich beim"
+          ],
+          [
+            "User: Mir geht es gut, danke! Ich lerne gerade Deutsch und trinke Kaffee.\nMEENA:",
+            "Wunderbar! Deutsche Schriftsteller wie Goethe, Rilke und Hermann Hesse haben zei"
+          ]
+        ]
+      }
+    },
+    "leakage": {
+      "val_conv_id_leakage": 0,
+      "test_conv_id_leakage": 0,
+      "val_response_leakage": 0,
+      "test_response_leakage": 0
+    }
+  },
+  "combined_stats": {
+    "total_turns": 4771,
+    "total_tokens": 856981,
+    "total_conversations": 3056
+  },
+  "held_out_benchmark": {
+    "total_prompts": 100,
+    "overlap_with_pretraining_train": 0,
+    "overlap_with_curated_train": 0
+  }
+}

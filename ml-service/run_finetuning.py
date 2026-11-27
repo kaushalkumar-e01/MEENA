@@ -97,7 +97,9 @@ def run_finetuning(
         num_epochs=epochs,
         device=device,
         mixed_precision=mixed_precision,
-        checkpoint_dir=checkpoint_dir
+        checkpoint_dir=checkpoint_dir,
+        max_val_batches=6,
+        log_interval=5
     )
 
     trainer = MeenaTrainer(
@@ -141,6 +143,7 @@ def run_finetuning(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument("--pretrained-ckpt", type=str, default="ml-service/checkpoints/checkpoint_task7_pretrained.pt")
     parser.add_argument("--epochs", type=int, default=8)
     parser.add_argument("--batch-size", type=int, default=4)
     parser.add_argument("--grad-accum", type=int, default=4)
@@ -148,6 +151,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     run_finetuning(
+        pretrained_ckpt=args.pretrained_ckpt,
         epochs=args.epochs,
         batch_size=args.batch_size,
         grad_accum=args.grad_accum,

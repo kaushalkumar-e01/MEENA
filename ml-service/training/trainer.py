@@ -260,13 +260,14 @@ class MeenaTrainer:
                 print(
                     f"Epoch [{epoch:02d}/{self.config.num_epochs:02d}] "
                     f"Step [{batch_idx:04d}/{epoch_batches:04d}] "
-                    f"Loss: {avg_recent_loss:.4f} | LR: {current_lr:.2e}{vram_info}"
+                    f"Loss: {avg_recent_loss:.4f} | LR: {current_lr:.2e}{vram_info}",
+                    flush=True
                 )
                 accumulated_loss = 0.0
 
         avg_epoch_loss = total_epoch_loss / max(epoch_batches, 1)
         duration = time.time() - epoch_start_time
-        print(f" -> Epoch {epoch} Complete | Train Loss: {avg_epoch_loss:.4f} | Time: {duration:.1f}s")
+        print(f" -> Epoch {epoch} Complete | Train Loss: {avg_epoch_loss:.4f} | Time: {duration:.1f}s", flush=True)
         return avg_epoch_loss
 
     @torch.no_grad()
@@ -451,7 +452,8 @@ class MeenaTrainer:
                 print(
                     f" -> Validation: Loss: {val_metrics['val_loss']:.4f} | "
                     f"Perplexity: {val_metrics['val_perplexity']} | "
-                    f"Token Acc: {val_metrics['val_token_accuracy']:.2f}%"
+                    f"Token Acc: {val_metrics['val_token_accuracy']:.2f}%",
+                    flush=True
                 )
             final_val_metrics = val_metrics
 

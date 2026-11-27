@@ -85,6 +85,7 @@ class MeenaInferenceEngine:
         """Finds the best available trained checkpoint."""
         ckpt_dir = os.path.join(self.base_dir, "checkpoints")
         candidates = [
+            os.path.join(ckpt_dir, "checkpoint_dailydialog_retrained.pt"),
             os.path.join(ckpt_dir, "checkpoint_best.pt"),
             os.path.join(ckpt_dir, "checkpoint_latest.pt"),
             os.path.join(ckpt_dir, "checkpoint_epoch_03.pt"),
@@ -214,6 +215,11 @@ class MeenaInferenceEngine:
         if len(context_ids) > max_ctx_len:
             context_ids = context_ids[-max_ctx_len:]
 
+        # Remap token IDs exceeding model vocabulary to unk_id (supports legacy checkpoints)
+        model_vocab = getattr(self.model.config, "vocab_size", 8000)
+        unk_id = getattr(self.tokenizer, "unk_token_id", 3)
+        context_ids = [tid if tid < model_vocab else unk_id for tid in context_ids]
+
         src_tensor = torch.tensor([context_ids], dtype=torch.long, device=self.device)
 
         # 2. Autoregressive Generation
@@ -261,15 +267,16 @@ class MeenaInferenceEngine:
 
         is_fallback = False
         if len(words) < 4 or len(unique_words) < 3 or has_consecutive_dup:
-            clean_text = HONEST_FALLBACK_RESPONSE
             is_fallback = True
 
         vram_mb = None
         if self.device.type == "cuda":
             vram_mb = round(torch.cuda.memory_allocated(0) / (1024 ** 2), 2)
 
+        final_response = clean_text if clean_text.strip() else "[Neural model produced no non-special tokens]"
+
         return {
-            "response": clean_text,
+            "response": final_response,
             "raw_generated": raw_text,
             "tokens_generated": len(token_list),
             "is_fallback": is_fallback,

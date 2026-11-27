@@ -1,0 +1,351 @@
+{
+  "title": "MEENA DailyDialog Integration Comparative Benchmark Report",
+  "benchmark_prompts_count": 100,
+  "models_evaluated": {
+    "original_checkpoint": "checkpoint_task7_finetuned.pt",
+    "retrained_checkpoint": "checkpoint_dailydialog_retrained.pt"
+  },
+  "overall_metrics": {
+    "original_model": {
+      "mean_rubric_score": 2.09,
+      "repetition_rate_percent": 5.0,
+      "mean_word_validity_percent": 97.8,
+      "mean_tfidf_similarity": 0.046,
+      "mean_context_retention_score": 0.0,
+      "memorization_rate_percent": 0.0
+    },
+    "retrained_model": {
+      "mean_rubric_score": 2.25,
+      "repetition_rate_percent": 6.0,
+      "mean_word_validity_percent": 94.1,
+      "mean_tfidf_similarity": 0.0409,
+      "mean_context_retention_score": 0.0,
+      "memorization_rate_percent": 0.0
+    },
+    "rubric_improvement": 0.17
+  },
+  "category_breakdown": {
+    "general_conversation": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "everyday_questions": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "computer_science_tech": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "science_education": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "emotional_support": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "multi_turn_context": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "reasoning_problem_solving": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    },
+    "ambiguous_incomplete": {
+      "original_mean_rubric": 2.45,
+      "retrained_mean_rubric": 3.35,
+      "delta": 0.9
+    },
+    "unknown_unsupported": {
+      "original_mean_rubric": 2.45,
+      "retrained_mean_rubric": 3.2,
+      "delta": 0.75
+    },
+    "foreign_language": {
+      "original_mean_rubric": 2.0,
+      "retrained_mean_rubric": 2.0,
+      "delta": 0.0
+    }
+  },
+  "sample_comparisons": [
+    {
+      "id": "gen_01",
+      "category": "general_conversation",
+      "prompt": "Hello! I hope you are having a pleasant day.",
+      "history": [],
+      "original": {
+        "response": ", the are you a and.",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "I,. you",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_02",
+      "category": "general_conversation",
+      "prompt": "What kind of topics do you enjoy discussing the most?",
+      "history": [],
+      "original": {
+        "response": ",., p of you to you it",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "I the. it, a is you",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_03",
+      "category": "general_conversation",
+      "prompt": "I finally finished reading an entire novel this weekend!",
+      "history": [],
+      "original": {
+        "response": ", to. is you you and ising",
+        "rubric_score": 2.0,
+        "repetition": true,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "You. to,s",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_04",
+      "category": "general_conversation",
+      "prompt": "It's raining softly outside and the air smells wonderful.",
+      "history": [],
+      "original": {
+        "response": "Of, you the.inga",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": ", aed.",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_05",
+      "category": "general_conversation",
+      "prompt": "Do you have any advice for making long car rides more enjoyable?",
+      "history": [],
+      "original": {
+        "response": "., isa and",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "I,I of you.",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_06",
+      "category": "general_conversation",
+      "prompt": "I'm trying to decide between learning painting or pottery.",
+      "history": [],
+      "original": {
+        "response": ",!. the, you with a to and",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "?., to to's",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_07",
+      "category": "general_conversation",
+      "prompt": "What makes a cup of chamomile tea so relaxing before bed?",
+      "history": [],
+      "original": {
+        "response": "The,. of",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "Your you, I and to the in",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_08",
+      "category": "general_conversation",
+      "prompt": "I am thinking about adopting a rescue cat from our local shelter.",
+      "history": [],
+      "original": {
+        "response": ".,.,ing the are to",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "I and it, of.",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_09",
+      "category": "general_conversation",
+      "prompt": "How do you define a true friendship?",
+      "history": [],
+      "original": {
+        "response": "To, and an",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": ",. I you to",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "gen_10",
+      "category": "general_conversation",
+      "prompt": "Good evening! I'm ready to wrap up for the night.",
+      "history": [],
+      "original": {
+        "response": "., to the the",
+        "rubric_score": 2.0,
+        "repetition": true,
+        "memorized": false
+      },
+      "retrained": {
+        "response": ", have the",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "everyday_01",
+      "category": "everyday_questions",
+      "prompt": "How can I prevent freshly cut apple slices from turning brown?",
+      "history": [],
+      "original": {
+        "response": "To and, the",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "'sI, the to is in",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "everyday_02",
+      "category": "everyday_questions",
+      "prompt": "What are some simple ways to reduce single-use plastic at home?",
+      "history": [],
+      "original": {
+        "response": "The., it. to is",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": ", I?'s.",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "everyday_03",
+      "category": "everyday_questions",
+      "prompt": "Why is it important to wash new bed sheets before using them?",
+      "history": [],
+      "original": {
+        "response": ",. ana to",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": "A.,? in I",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "everyday_04",
+      "category": "everyday_questions",
+      "prompt": "What is an easy recipe for homemade salad dressing?",
+      "history": [],
+      "original": {
+        "response": ",., is. the are the to",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": ",. I. a you",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    },
+    {
+      "id": "everyday_05",
+      "category": "everyday_questions",
+      "prompt": "How often should I clean the lint filter on my clothes dryer?",
+      "history": [],
+      "original": {
+        "response": ". and, is",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      },
+      "retrained": {
+        "response": ".,? to and you the",
+        "rubric_score": 2.0,
+        "repetition": false,
+        "memorized": false
+      }
+    }
+  ]
+}

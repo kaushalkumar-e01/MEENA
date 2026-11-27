@@ -85,15 +85,17 @@ export function ChatHeader() {
         ) : (
           <div className="flex items-center gap-2 min-w-0 group">
             <h1 className="font-semibold text-sm text-text-primary-light dark:text-text-primary-dark truncate">
-              {activeConv?.title || 'New Conversation'}
+              {activeConv?.title || 'MEENA'}
             </h1>
-            <button
-              onClick={() => { setTitleText(activeConv?.title || ''); setIsEditingTitle(true); }}
-              className="opacity-0 group-hover:opacity-100 text-text-muted-light dark:text-text-muted-dark hover:text-accent-500 transition p-0.5"
-              title="Edit title"
-            >
-              <Edit2 className="w-3 h-3" />
-            </button>
+            {activeConv && (
+              <button
+                onClick={() => { setTitleText(activeConv?.title || ''); setIsEditingTitle(true); }}
+                className="opacity-0 group-hover:opacity-100 text-text-muted-light dark:text-text-muted-dark hover:text-accent-500 transition p-0.5"
+                title="Edit title"
+              >
+                <Edit2 className="w-3 h-3" />
+              </button>
+            )}
           </div>
         )}
       </div>
@@ -117,8 +119,8 @@ export function ChatHeader() {
           </span>
         </button>
 
-        {/* Share Button (disabled in temporary mode) */}
-        {!isTemporaryMode && (
+        {/* Share Button (disabled in temporary mode or without an active conversation) */}
+        {!isTemporaryMode && activeConv && (
           <button
             onClick={() => setActiveModal('share')}
             className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white dark:bg-[#292226] border border-[#E7DFD7] dark:border-[#382F34] text-text-secondary-light dark:text-text-secondary-dark hover:bg-black/5 dark:hover:bg-white/5 transition shadow-sm"

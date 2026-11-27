@@ -1,0 +1,38 @@
+{
+  "dataset_name": "MEENA_DailyDialog_Curated_Combined",
+  "description": "Integration of Kaggle DailyDialog with MEENA Curated Empathetic Corpus",
+  "dailydialog_source_files": [
+    "train.csv",
+    "validation.csv",
+    "test.csv"
+  ],
+  "dailydialog_raw_counts": {
+    "train": 11118,
+    "validation": 1000,
+    "test": 1000,
+    "total": 13118
+  },
+  "dailydialog_cleaned_counts": {
+    "train_zero_leakage": 10131,
+    "val_zero_leakage": 987,
+    "test_zero_leakage": 996,
+    "purged_cross_split_duplicates": 230
+  },
+  "sampling_strategy": {
+    "dailydialog_sampled_train_dialogues": 2500,
+    "meena_curated_weight_multiplier": 12,
+    "meena_train_fraction": 0.1957
+  },
+  "final_dataset_sizes": {
+    "train_pairs": 12507,
+    "dailydialog_train_pairs": 10059,
+    "meena_curated_train_pairs": 2448,
+    "val_pairs": 3810,
+    "test_pairs": 3703
+  },
+  "files": {
+    "train": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\combined\\train.jsonl",
+    "val": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\combined\\val.jsonl",
+    "test": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\combined\\test.jsonl"
+  }
+}

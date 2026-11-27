@@ -1,0 +1,5012 @@
+{
+  "timestamp": "2026-11-10 23:58:01",
+  "total_prompts": 100,
+  "task4_checkpoint": "checkpoint_task4_best.pt",
+  "task5_checkpoint": "checkpoint_task5_best.pt",
+  "overall_metrics": {
+    "task4_avg_rubric_score_1_to_5": 2.28,
+    "task5_avg_rubric_score_1_to_5": 2.25,
+    "task4_repetitive_prompts_count": 0,
+    "task5_repetitive_prompts_count": 0,
+    "task4_valid_word_ratio": 0.318,
+    "task5_valid_word_ratio": 0.233,
+    "task4_avg_tfidf_semantic_similarity": 0.006,
+    "task5_avg_tfidf_semantic_similarity": 0.005
+  },
+  "category_summary": {
+    "general_conversation": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 2.0,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.0
+    },
+    "everyday_questions": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 1.9,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.0
+    },
+    "computer_science_tech": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 1.9,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.007
+    },
+    "science_education": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 2.0,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.0
+    },
+    "emotional_support": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 2.0,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.0
+    },
+    "multi_turn_context": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 2.0,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.004,
+      "t5_avg_tfidf": 0.01
+    },
+    "reasoning_problem_solving": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 2.0,
+      "t5_avg_rubric_1_to_5": 1.9,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.008
+    },
+    "ambiguous_incomplete": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 3.5,
+      "t5_avg_rubric_1_to_5": 3.25,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.052,
+      "t5_avg_tfidf": 0.023
+    },
+    "unknown_unsupported": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 3.5,
+      "t5_avg_rubric_1_to_5": 3.35,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.0
+    },
+    "foreign_language": {
+      "count": 10,
+      "t4_avg_rubric_1_to_5": 2.0,
+      "t5_avg_rubric_1_to_5": 2.0,
+      "t4_repetitive_count": 0,
+      "t5_repetitive_count": 0,
+      "t4_avg_tfidf": 0.0,
+      "t5_avg_tfidf": 0.0
+    }
+  },
+  "scoring_rubric": {
+    "1": "Incoherent or irrelevant — output contains broken subwords, heavy noise, or unrelated text.",
+    "2": "Partially relevant but mostly incorrect or unclear — isolated recognizable words, but lacks syntax or meaning.",
+    "3": "Understandable but incomplete or weak — basic sentence structure discernible, partial semantic relevance.",
+    "4": "Relevant, coherent, and useful — well-formed grammar, directly addresses prompt, zero stuttering.",
+    "5": "Clear, accurate, and contextually appropriate — fluent, logically sound, accurate context handling."
+  },
+  "results": [
+    {
+      "id": "gen_01",
+      "category": "general_conversation",
+      "prompt": "Hello! I hope you are having a pleasant day.",
+      "history": [],
+      "expected_concepts": [
+        "hello",
+        "pleasant",
+        "day",
+        "thank",
+        "hope",
+        "well"
+      ],
+      "task4": {
+        "raw_generated": "���)(!''� pro�� w�le",
+        "clean_response": "���)(!''� pro�� w�le",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "(�'�al()ou9�'� m)�",
+        "clean_response": "(�'�al()ou9�'� m)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_02",
+      "category": "general_conversation",
+      "prompt": "What kind of topics do you enjoy discussing the most?",
+      "history": [],
+      "expected_concepts": [
+        "topics",
+        "discuss",
+        "science",
+        "technology",
+        "mindful",
+        "chat"
+      ],
+      "task4": {
+        "raw_generated": ")'�leot�ou�(�)) e���",
+        "clean_response": ")'�leot�ou�(�)) e���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "le'��)� wpe(�(�)�%User' m",
+        "clean_response": "Le'��)� wpe(�(�)�%User' m",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_03",
+      "category": "general_conversation",
+      "prompt": "I finally finished reading an entire novel this weekend!",
+      "history": [],
+      "expected_concepts": [
+        "novel",
+        "read",
+        "book",
+        "congratulations",
+        "story",
+        "weekend"
+      ],
+      "task4": {
+        "raw_generated": " it m�'��)�')��et(��ou",
+        "clean_response": "It m�'��)�')��et(��ou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "' it� e�",
+        "clean_response": "' it� e�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_04",
+      "category": "general_conversation",
+      "prompt": "It's raining softly outside and the air smells wonderful.",
+      "history": [],
+      "expected_concepts": [
+        "rain",
+        "cozy",
+        "smell",
+        "peaceful",
+        "nature",
+        "petrichor"
+      ],
+      "task4": {
+        "raw_generated": "�User'���otou؇ mou",
+        "clean_response": "�User'���otou؇ mou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.667,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'���)��",
+        "clean_response": "�'���)��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_05",
+      "category": "general_conversation",
+      "prompt": "Do you have any advice for making long car rides more enjoyable?",
+      "history": [],
+      "expected_concepts": [
+        "podcast",
+        "music",
+        "audiobook",
+        "scenery",
+        "snacks",
+        "breaks"
+      ],
+      "task4": {
+        "raw_generated": ")��' w�(�le e",
+        "clean_response": ")��' w�(�le e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��'!�ou���) m��",
+        "clean_response": "��'!�ou���) m��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_06",
+      "category": "general_conversation",
+      "prompt": "I'm trying to decide between learning painting or pottery.",
+      "history": [],
+      "expected_concepts": [
+        "painting",
+        "pottery",
+        "creative",
+        "hands",
+        "color",
+        "tactile"
+      ],
+      "task4": {
+        "raw_generated": "'')�",
+        "clean_response": "'')�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'��'ou",
+        "clean_response": "'��'ou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_07",
+      "category": "general_conversation",
+      "prompt": "What makes a cup of chamomile tea so relaxing before bed?",
+      "history": [],
+      "expected_concepts": [
+        "chamomile",
+        "tea",
+        "sleep",
+        "calming",
+        "herbal",
+        "soothing"
+      ],
+      "task4": {
+        "raw_generated": "�'���(�al'� m��)���",
+        "clean_response": "�'���(�al'� m��)���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'� m!ع epe�))'",
+        "clean_response": "�'� m!ع epe�))'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_08",
+      "category": "general_conversation",
+      "prompt": "I am thinking about adopting a rescue cat from our local shelter.",
+      "history": [],
+      "expected_concepts": [
+        "cat",
+        "rescue",
+        "shelter",
+        "adopt",
+        "companion",
+        "care"
+      ],
+      "task4": {
+        "raw_generated": "'�ou�)��ity'��",
+        "clean_response": "'�ou�)��ity'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "' m�؁�ou'�)�)(�ot m�",
+        "clean_response": "' m�؁�ou'�)�)(�ot m�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_09",
+      "category": "general_conversation",
+      "prompt": "How do you define a true friendship?",
+      "history": [],
+      "expected_concepts": [
+        "friendship",
+        "trust",
+        "support",
+        "honesty",
+        "loyalty",
+        "care"
+      ],
+      "task4": {
+        "raw_generated": "'�)User�)�)�'leet( pro�",
+        "clean_response": "'�)User�)�)�'leet( pro�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.667,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�' e it�)le9'恇)ot",
+        "clean_response": "�' e it�)le9'恇)ot",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "gen_10",
+      "category": "general_conversation",
+      "prompt": "Good evening! I'm ready to wrap up for the night.",
+      "history": [],
+      "expected_concepts": [
+        "evening",
+        "goodnight",
+        "rest",
+        "sleep",
+        "unwind",
+        "tomorrow"
+      ],
+      "task4": {
+        "raw_generated": "le�ou))���",
+        "clean_response": "Le�ou))���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�') m'le����( e m�'��",
+        "clean_response": "�') m'le����( e m�'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_01",
+      "category": "everyday_questions",
+      "prompt": "How can I prevent freshly cut apple slices from turning brown?",
+      "history": [],
+      "expected_concepts": [
+        "lemon",
+        "juice",
+        "acid",
+        "oxidation",
+        "water",
+        "salt"
+      ],
+      "task4": {
+        "raw_generated": "���User",
+        "clean_response": "���User",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": ") m�'��e)(�'",
+        "clean_response": ") m�'��e)(�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_02",
+      "category": "everyday_questions",
+      "prompt": "What are some simple ways to reduce single-use plastic at home?",
+      "history": [],
+      "expected_concepts": [
+        "reusable",
+        "bags",
+        "bottles",
+        "containers",
+        "plastic",
+        "recycle"
+      ],
+      "task4": {
+        "raw_generated": "'��)otle)�'��",
+        "clean_response": "'��)otle)�'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'�)�� w()�)�' m�(%ou�����",
+        "clean_response": "'�)�� w()�)�' m�(%ou�����",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_03",
+      "category": "everyday_questions",
+      "prompt": "Why is it important to wash new bed sheets before using them?",
+      "history": [],
+      "expected_concepts": [
+        "wash",
+        "sheets",
+        "chemicals",
+        "dust",
+        "manufacturing",
+        "soften"
+      ],
+      "task4": {
+        "raw_generated": "'��)ؙ�ou�",
+        "clean_response": "'��)ؙ�ou�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�al!�''��ou)��� w(",
+        "clean_response": "�al!�''��ou)��� w(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_04",
+      "category": "everyday_questions",
+      "prompt": "What is an easy recipe for homemade salad dressing?",
+      "history": [],
+      "expected_concepts": [
+        "olive",
+        "oil",
+        "vinegar",
+        "mustard",
+        "lemon",
+        "salt",
+        "pepper"
+      ],
+      "task4": {
+        "raw_generated": "ou'�)�'���) m(�%e",
+        "clean_response": "Ou'�)�'���) m(�%e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "( it�'�ou�(�",
+        "clean_response": "( it�'�ou�(�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_05",
+      "category": "everyday_questions",
+      "prompt": "How often should I clean the lint filter on my clothes dryer?",
+      "history": [],
+      "expected_concepts": [
+        "lint",
+        "dryer",
+        "filter",
+        "clean",
+        "every",
+        "load",
+        "fire"
+      ],
+      "task4": {
+        "raw_generated": "� w�)'�' ele",
+        "clean_response": "� w�)'�' ele",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'oule)'",
+        "clean_response": "�'oule)'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_06",
+      "category": "everyday_questions",
+      "prompt": "How can I remove coffee stains from a white cotton shirt?",
+      "history": [],
+      "expected_concepts": [
+        "cold",
+        "water",
+        "detergent",
+        "stain",
+        "blot",
+        "wash"
+      ],
+      "task4": {
+        "raw_generated": "ou'���pe���al) pro�(",
+        "clean_response": "Ou'���pe���al) pro�(",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 1.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�ou�')((��� e�ح",
+        "clean_response": "�ou�')((��� e�ح",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_07",
+      "category": "everyday_questions",
+      "prompt": "What is the difference between baking powder and baking soda?",
+      "history": [],
+      "expected_concepts": [
+        "baking",
+        "soda",
+        "powder",
+        "acid",
+        "leavening",
+        "chemical"
+      ],
+      "task4": {
+        "raw_generated": "� it)�' e�' w",
+        "clean_response": "� it)�' e�' w",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�)'��'!� e�e m)� m�User",
+        "clean_response": "�)'��'!� e�e m)� m�User",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_08",
+      "category": "everyday_questions",
+      "prompt": "How do I care for a wooden cutting board so it doesn't crack?",
+      "history": [],
+      "expected_concepts": [
+        "mineral",
+        "oil",
+        "board",
+        "wood",
+        "handwash",
+        "dry",
+        "moisture"
+      ],
+      "task4": {
+        "raw_generated": "')����)",
+        "clean_response": "')����)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "')��� w)�(�",
+        "clean_response": "')��� w)�(�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_09",
+      "category": "everyday_questions",
+      "prompt": "What are some high-protein snacks that don't need refrigeration?",
+      "history": [],
+      "expected_concepts": [
+        "nuts",
+        "seeds",
+        "jerky",
+        "chickpeas",
+        "protein",
+        "bars"
+      ],
+      "task4": {
+        "raw_generated": "'�' me e�� w��",
+        "clean_response": "'�' me e�� w��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'ou) m!'�(�",
+        "clean_response": "�'ou) m!'�(�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "everyday_10",
+      "category": "everyday_questions",
+      "prompt": "Why do onions make our eyes water when we chop them?",
+      "history": [],
+      "expected_concepts": [
+        "sulfur",
+        "compounds",
+        "eyes",
+        "tears",
+        "syn-propanethial-s-oxide",
+        "enzymes"
+      ],
+      "task4": {
+        "raw_generated": "'ou�(",
+        "clean_response": "'ou�(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'��'ot��)",
+        "clean_response": "�'��'ot��)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_01",
+      "category": "computer_science_tech",
+      "prompt": "What is the difference between a stack and a queue data structure?",
+      "history": [],
+      "expected_concepts": [
+        "lifo",
+        "fifo",
+        "stack",
+        "queue",
+        "push",
+        "pop",
+        "enqueue"
+      ],
+      "task4": {
+        "raw_generated": "�'��'al))� e�� m(� wou",
+        "clean_response": "�'��'al))� e�� m(� wou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�)()ou�'�'�過)",
+        "clean_response": "�)()ou�'�'�過)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_02",
+      "category": "computer_science_tech",
+      "prompt": "Why are hash tables able to achieve O(1) average lookup time?",
+      "history": [],
+      "expected_concepts": [
+        "hash",
+        "function",
+        "array",
+        "bucket",
+        "index",
+        "constant",
+        "time"
+      ],
+      "task4": {
+        "raw_generated": "�ou���)'��e)((�� m it",
+        "clean_response": "�ou���)'��e)((�� m it",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "''� m it",
+        "clean_response": "''� m it",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_03",
+      "category": "computer_science_tech",
+      "prompt": "What is an SQL foreign key and why does it matter?",
+      "history": [],
+      "expected_concepts": [
+        "foreign",
+        "key",
+        "referential",
+        "integrity",
+        "table",
+        "relation"
+      ],
+      "task4": {
+        "raw_generated": "�)�'���(�",
+        "clean_response": "�)�'���(�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": ")User���'ou�)%' it",
+        "clean_response": ")User���'ou�)%' it",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.667,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.071,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_04",
+      "category": "computer_science_tech",
+      "prompt": "What is the purpose of a virtual DOM in libraries like React?",
+      "history": [],
+      "expected_concepts": [
+        "virtual",
+        "dom",
+        "diffing",
+        "reconciliation",
+        "batch",
+        "render"
+      ],
+      "task4": {
+        "raw_generated": "ou��')(�)'le mou� it",
+        "clean_response": "Ou��')(�)'le mou� it",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.25,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 1.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'ou'(���� it)�)���('���)�",
+        "clean_response": "'ou'(���� it)�)���('���)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_05",
+      "category": "computer_science_tech",
+      "prompt": "Explain what a memory leak is in software.",
+      "history": [],
+      "expected_concepts": [
+        "memory",
+        "leak",
+        "allocation",
+        "garbage",
+        "collection",
+        "unreleased"
+      ],
+      "task4": {
+        "raw_generated": "�')��lepe'ot9'",
+        "clean_response": "�')��lepe'ot9'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��'���'�()� m�",
+        "clean_response": "��'���'�()� m�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_06",
+      "category": "computer_science_tech",
+      "prompt": "What is the difference between symmetric and asymmetric encryption?",
+      "history": [],
+      "expected_concepts": [
+        "symmetric",
+        "asymmetric",
+        "private",
+        "public",
+        "key",
+        "encrypt"
+      ],
+      "task4": {
+        "raw_generated": "�'�('�) it�)����ou�",
+        "clean_response": "�'�('�) it�)����ou�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "(!�'",
+        "clean_response": "(!�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_07",
+      "category": "computer_science_tech",
+      "prompt": "Why is immutability valued in functional programming?",
+      "history": [],
+      "expected_concepts": [
+        "immutable",
+        "state",
+        "side-effects",
+        "pure",
+        "functions",
+        "predictable"
+      ],
+      "task4": {
+        "raw_generated": "le('���",
+        "clean_response": "Le('���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'al�ou��",
+        "clean_response": "�'al�ou��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_08",
+      "category": "computer_science_tech",
+      "prompt": "What does continuous integration (CI) automate for developers?",
+      "history": [],
+      "expected_concepts": [
+        "ci",
+        "build",
+        "test",
+        "automation",
+        "pipeline",
+        "code",
+        "merge"
+      ],
+      "task4": {
+        "raw_generated": "�' it'",
+        "clean_response": "�' it'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.8,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "le'( e)�ou'�(al���'�",
+        "clean_response": "Le'( e)�ou'�(al���'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_09",
+      "category": "computer_science_tech",
+      "prompt": "How does a CDN speed up website loading for global users?",
+      "history": [],
+      "expected_concepts": [
+        "cdn",
+        "cache",
+        "edge",
+        "server",
+        "latency",
+        "geographic",
+        "assets"
+      ],
+      "task4": {
+        "raw_generated": "'��)�����ot m)�ou pro(���()",
+        "clean_response": "'��)�����ot m)�ou pro(���()",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'�(al!��)� w��ot�leou e",
+        "clean_response": "'�(al!��)� w��ot�leou e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "cs_10",
+      "category": "computer_science_tech",
+      "prompt": "What is the difference between compiled and interpreted languages?",
+      "history": [],
+      "expected_concepts": [
+        "compiled",
+        "interpreted",
+        "machine",
+        "code",
+        "bytecode",
+        "runtime"
+      ],
+      "task4": {
+        "raw_generated": "'(�)( w� it�",
+        "clean_response": "'(�)( w� it�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "ou�'؁",
+        "clean_response": "Ou�'؁",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_01",
+      "category": "science_education",
+      "prompt": "Why does the sky appear blue on a clear sunny day?",
+      "history": [],
+      "expected_concepts": [
+        "rayleigh",
+        "scattering",
+        "blue",
+        "wavelength",
+        "atmosphere",
+        "light"
+      ],
+      "task4": {
+        "raw_generated": "�'�����)",
+        "clean_response": "�'�����)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�' e w it�� m��))���",
+        "clean_response": "�' e w it�� m��))���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_02",
+      "category": "science_education",
+      "prompt": "What causes earthquakes along tectonic faults?",
+      "history": [],
+      "expected_concepts": [
+        "tectonic",
+        "fault",
+        "friction",
+        "seismic",
+        "stress",
+        "release"
+      ],
+      "task4": {
+        "raw_generated": "'�) e'��(�ou",
+        "clean_response": "'�) e'��(�ou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�)'����(�al",
+        "clean_response": "�)'����(�al",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_03",
+      "category": "science_education",
+      "prompt": "How do sound waves travel through air to reach our ears?",
+      "history": [],
+      "expected_concepts": [
+        "sound",
+        "waves",
+        "compression",
+        "vibration",
+        "air",
+        "eardrum"
+      ],
+      "task4": {
+        "raw_generated": "'��ot�!le)",
+        "clean_response": "'��ot�!le)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'� it(��'�al��ou",
+        "clean_response": "'� it(��'�al��ou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_04",
+      "category": "science_education",
+      "prompt": "What is the difference between a virus and a bacterium?",
+      "history": [],
+      "expected_concepts": [
+        "virus",
+        "bacteria",
+        "living",
+        "cell",
+        "antibiotic",
+        "host"
+      ],
+      "task4": {
+        "raw_generated": "'(�)��e w�懁� m�� m(le e'",
+        "clean_response": "'(�)��e w�懁� m�� m(le e'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "(������')",
+        "clean_response": "(������')",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_05",
+      "category": "science_education",
+      "prompt": "Why do stars twinkle while planets shine with a steady light?",
+      "history": [],
+      "expected_concepts": [
+        "atmospheric",
+        "turbulence",
+        "twinkle",
+        "refraction",
+        "point",
+        "source"
+      ],
+      "task4": {
+        "raw_generated": "'ot�e��'al)",
+        "clean_response": "'ot�e��'al)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": ")('� it�ou�al)� m�User�",
+        "clean_response": ")('� it�ou�al)� m�User�",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_06",
+      "category": "science_education",
+      "prompt": "How does carbon-14 dating determine the age of ancient artifacts?",
+      "history": [],
+      "expected_concepts": [
+        "carbon-14",
+        "isotope",
+        "decay",
+        "half-life",
+        "organic",
+        "radioactive"
+      ],
+      "task4": {
+        "raw_generated": "''(�ou)�� it�",
+        "clean_response": "''(�ou)�� it�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'��ou))",
+        "clean_response": "'��ou))",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_07",
+      "category": "science_education",
+      "prompt": "What is the function of red blood cells in the human body?",
+      "history": [],
+      "expected_concepts": [
+        "hemoglobin",
+        "oxygen",
+        "transport",
+        "lungs",
+        "tissues",
+        "red",
+        "blood"
+      ],
+      "task4": {
+        "raw_generated": "'� it���')al�",
+        "clean_response": "'� it���')al�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'�)��)User'al(�e�",
+        "clean_response": "'�)��)User'al(�e�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_08",
+      "category": "science_education",
+      "prompt": "How do rainbows form when it rains during sunshine?",
+      "history": [],
+      "expected_concepts": [
+        "refraction",
+        "reflection",
+        "dispersion",
+        "water",
+        "droplets",
+        "spectrum"
+      ],
+      "task4": {
+        "raw_generated": "al�))ou�!� w'",
+        "clean_response": "Al�))ou�!� w'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�ot w'�)e m'�(�湑��) m�ou��et�",
+        "clean_response": "�ot w'�)e m'�(�湑��) m�ou��et�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_09",
+      "category": "science_education",
+      "prompt": "What causes ocean currents like the Gulf Stream?",
+      "history": [],
+      "expected_concepts": [
+        "wind",
+        "temperature",
+        "salinity",
+        "coriolis",
+        "thermohaline",
+        "circulation"
+      ],
+      "task4": {
+        "raw_generated": "'ot m)؁(peeou�",
+        "clean_response": "'ot m)؁(peeou�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��'al)�(�'���lepe",
+        "clean_response": "��'al)�(�'���lepe",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "sci_10",
+      "category": "science_education",
+      "prompt": "What happens during a solar eclipse?",
+      "history": [],
+      "expected_concepts": [
+        "moon",
+        "sun",
+        "earth",
+        "shadow",
+        "umbra",
+        "eclipse",
+        "block"
+      ],
+      "task4": {
+        "raw_generated": "�' e�))��",
+        "clean_response": "�' e�))��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "���('�'�et� itle� w)��",
+        "clean_response": "���('�'�et� itle� w)��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_01",
+      "category": "emotional_support",
+      "prompt": "I worked so hard on a job application and just received a generic rejection email.",
+      "history": [],
+      "expected_concepts": [
+        "rejection",
+        "disappointment",
+        "understandable",
+        "effort",
+        "worth",
+        "proud"
+      ],
+      "task4": {
+        "raw_generated": "'al�)���)� it",
+        "clean_response": "'al�)���)� it",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'ot��'���)pe�)",
+        "clean_response": "'ot��'���)pe�)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_02",
+      "category": "emotional_support",
+      "prompt": "I feel exhausted from trying to make everyone else happy all the time.",
+      "history": [],
+      "expected_concepts": [
+        "people-pleasing",
+        "exhausting",
+        "boundaries",
+        "needs",
+        "care",
+        "saying",
+        "no"
+      ],
+      "task4": {
+        "raw_generated": "'Wou�ع�)�� pro�9�",
+        "clean_response": "'Wou�ع�)�� pro�9�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'����؁",
+        "clean_response": "�'����؁",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_03",
+      "category": "emotional_support",
+      "prompt": "My best friend forgot my birthday yesterday and it really hurt my feelings.",
+      "history": [],
+      "expected_concepts": [
+        "hurt",
+        "birthday",
+        "friend",
+        "feeling",
+        "talk",
+        "honest",
+        "gently"
+      ],
+      "task4": {
+        "raw_generated": "'��(",
+        "clean_response": "'��(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'')�(",
+        "clean_response": "'')�(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_04",
+      "category": "emotional_support",
+      "prompt": "I made a careless mistake on my tax return and I'm panicked about getting audited.",
+      "history": [],
+      "expected_concepts": [
+        "panic",
+        "breath",
+        "amend",
+        "mistake",
+        "common",
+        "tax",
+        "fixable"
+      ],
+      "task4": {
+        "raw_generated": "�)��'�e�ou(� it�le e�",
+        "clean_response": "�)��'�e�ou(� it�le e�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "' e� m it��)",
+        "clean_response": "' e� m it��)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_05",
+      "category": "emotional_support",
+      "prompt": "I feel like I'm moving too slowly in life while everyone else is racing ahead.",
+      "history": [],
+      "expected_concepts": [
+        "pace",
+        "comparison",
+        "timeline",
+        "journey",
+        "unique",
+        "growth"
+      ],
+      "task4": {
+        "raw_generated": "')�ou��(�e��le)�",
+        "clean_response": "')�ou��(�e��le)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": ")'��( e�')�Userot�ou(� itle)�",
+        "clean_response": ")'��( e�')�Userot�ou(� itle)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.667,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_06",
+      "category": "emotional_support",
+      "prompt": "I had a panic attack at the grocery store today and felt so helpless.",
+      "history": [],
+      "expected_concepts": [
+        "panic",
+        "attack",
+        "scary",
+        "helpless",
+        "safe",
+        "breathing",
+        "compassion"
+      ],
+      "task4": {
+        "raw_generated": "�)���' it�",
+        "clean_response": "�)���' it�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": " it�(pe�'ou��)� m)��User",
+        "clean_response": "It�(pe�'ou��)� m)��User",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_07",
+      "category": "emotional_support",
+      "prompt": "I feel terrified of failing my driver's license road test tomorrow.",
+      "history": [],
+      "expected_concepts": [
+        "nervous",
+        "test",
+        "driving",
+        "prepared",
+        "breathe",
+        "normal",
+        "focus"
+      ],
+      "task4": {
+        "raw_generated": "')��(� pro�",
+        "clean_response": "')��(� pro�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'')�al�(���ou�",
+        "clean_response": "'')�al�(���ou�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_08",
+      "category": "emotional_support",
+      "prompt": "My grandmother's health is declining and I don't know how to cope with anticipatory grief.",
+      "history": [],
+      "expected_concepts": [
+        "grief",
+        "presence",
+        "cherish",
+        "moments",
+        "love",
+        "gentle",
+        "listen"
+      ],
+      "task4": {
+        "raw_generated": "'ot����(�)��e",
+        "clean_response": "'ot����(�)��e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'ou�(���)�le",
+        "clean_response": "'ou�(���)�le",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_09",
+      "category": "emotional_support",
+      "prompt": "I have so many unfinished projects around my apartment that they cause me stress.",
+      "history": [],
+      "expected_concepts": [
+        "unfinished",
+        "overwhelm",
+        "one",
+        "step",
+        "forgive",
+        "momentum",
+        "small"
+      ],
+      "task4": {
+        "raw_generated": "'�ou'�",
+        "clean_response": "'�ou'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'�!���ot�)�)�",
+        "clean_response": "�'�!���ot�)�)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "emot_10",
+      "category": "emotional_support",
+      "prompt": "I feel nervous about attending a networking dinner alone tonight.",
+      "history": [],
+      "expected_concepts": [
+        "networking",
+        "alone",
+        "curiosity",
+        "questions",
+        "listen",
+        "courage"
+      ],
+      "task4": {
+        "raw_generated": "�� e'�)�懹ou(�",
+        "clean_response": "�� e'�)�懹ou(�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�'!le w��'�ou(�� it'�)�",
+        "clean_response": "�'!le w��'�ou(�� it'�)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_01",
+      "category": "multi_turn_context",
+      "prompt": "What should I pack for the weather?",
+      "history": [
+        {
+          "role": "user",
+          "text": "I am traveling to Norway for a two-week hiking vacation in October."
+        },
+        {
+          "role": "assistant",
+          "text": "Norway in October is stunning with autumn colors, but mountain weather can be quite cold, windy, and wet."
+        }
+      ],
+      "expected_concepts": [
+        "layers",
+        "waterproof",
+        "jacket",
+        "boots",
+        "wool",
+        "warm",
+        "cold"
+      ],
+      "task4": {
+        "raw_generated": "(��)ou�(��' m e",
+        "clean_response": "(��)ou�(��' m e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�ou it��pe''�))",
+        "clean_response": "�ou it��pe''�))",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_02",
+      "category": "multi_turn_context",
+      "prompt": "Can you give me a simple code example of that in Python?",
+      "history": [
+        {
+          "role": "user",
+          "text": "What is list comprehension in Python?"
+        },
+        {
+          "role": "assistant",
+          "text": "List comprehension provides a concise syntax to create lists based on existing iterables."
+        }
+      ],
+      "expected_concepts": [
+        "example",
+        "squares",
+        "for",
+        "in",
+        "list",
+        "syntax"
+      ],
+      "task4": {
+        "raw_generated": "��'�",
+        "clean_response": "��'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "� it�')lepe��'",
+        "clean_response": "� it�')lepe��'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.8,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_03",
+      "category": "multi_turn_context",
+      "prompt": "What are some side effects of taking too much?",
+      "history": [
+        {
+          "role": "user",
+          "text": "I started taking vitamin D supplements because I work indoors all day."
+        },
+        {
+          "role": "assistant",
+          "text": "Vitamin D is important for bone density and immune function, especially with limited sun exposure."
+        }
+      ],
+      "expected_concepts": [
+        "hypercalcemia",
+        "kidney",
+        "toxicity",
+        "calcium",
+        "nausea",
+        "excess"
+      ],
+      "task4": {
+        "raw_generated": "')���'al(�� e� itot)W��",
+        "clean_response": "')���'al(�� e� itot)W��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�)'oue it��le'(�)�'",
+        "clean_response": "�)'oue it��le'(�)�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.8,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_04",
+      "category": "multi_turn_context",
+      "prompt": "How do I fix that merge conflict once it happens?",
+      "history": [
+        {
+          "role": "user",
+          "text": "My teammate and I edited the same line of code in our git repo."
+        },
+        {
+          "role": "assistant",
+          "text": "When two commits alter the same lines in a file, Git cannot automatically reconcile them and raises a merge conflict."
+        }
+      ],
+      "expected_concepts": [
+        "conflict",
+        "markers",
+        "edit",
+        "git",
+        "add",
+        "commit",
+        "resolve"
+      ],
+      "task4": {
+        "raw_generated": "�!�ou'� m",
+        "clean_response": "�!�ou'� m",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'��)( it�pe�'",
+        "clean_response": "'��)( it�pe�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.099,
+          "grammar_coherence": 0.8,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_05",
+      "category": "multi_turn_context",
+      "prompt": "Which one would you recommend for my vegetable garden?",
+      "history": [
+        {
+          "role": "user",
+          "text": "Should I use drip irrigation or regular sprinklers for watering?"
+        },
+        {
+          "role": "assistant",
+          "text": "Drip irrigation delivers water directly to the soil root zone with minimal evaporation, while sprinklers spray over the entire area."
+        }
+      ],
+      "expected_concepts": [
+        "drip",
+        "irrigation",
+        "roots",
+        "efficiency",
+        "fungal",
+        "water",
+        "vegetable"
+      ],
+      "task4": {
+        "raw_generated": "pe��'��",
+        "clean_response": "Pe��'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": ")!(�'ot���",
+        "clean_response": ")!(�'ot���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_06",
+      "category": "multi_turn_context",
+      "prompt": "How long should I steep it to get the best flavor?",
+      "history": [
+        {
+          "role": "user",
+          "text": "I bought some loose-leaf Japanese green tea."
+        },
+        {
+          "role": "assistant",
+          "text": "Japanese green tea like Sencha has delicate vegetal flavors that require careful water temperature."
+        }
+      ],
+      "expected_concepts": [
+        "minutes",
+        "steep",
+        "temperature",
+        "bitter",
+        "leaves",
+        "flavor"
+      ],
+      "task4": {
+        "raw_generated": "()�otUser it'�ou�)�'ou��We�'",
+        "clean_response": "()�otUser it'�ou�)�'ou��We�'",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 5,
+          "valid_word_ratio": 0.6,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.045,
+          "grammar_coherence": 0.8,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": ")ouUser'��(����(�",
+        "clean_response": ")ouUser'��(����(�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_07",
+      "category": "multi_turn_context",
+      "prompt": "What should I replace them with in my diet?",
+      "history": [
+        {
+          "role": "user",
+          "text": "My doctor told me to cut down on ultra-processed sugary drinks."
+        },
+        {
+          "role": "assistant",
+          "text": "Reducing sugary beverages is one of the most effective steps for metabolic health and sustained energy."
+        }
+      ],
+      "expected_concepts": [
+        "water",
+        "sparkling",
+        "tea",
+        "infused",
+        "lemon",
+        "herbal"
+      ],
+      "task4": {
+        "raw_generated": "�')��(�e���al w�User�'",
+        "clean_response": "�')��(�e���al w�User�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "al'!(ot it��e��",
+        "clean_response": "Al'!(ot it��e��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_08",
+      "category": "multi_turn_context",
+      "prompt": "Does that also apply to mobile apps?",
+      "history": [
+        {
+          "role": "user",
+          "text": "Why is responsive web design important?"
+        },
+        {
+          "role": "assistant",
+          "text": "Responsive web design allows websites to dynamically adapt their layout to different screen sizes and orientations."
+        }
+      ],
+      "expected_concepts": [
+        "native",
+        "screen",
+        "mobile",
+        "layout",
+        "adaptive",
+        "tablets"
+      ],
+      "task4": {
+        "raw_generated": "�)al('���e��",
+        "clean_response": "�)al('���e��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "� e''��� moue)ot؁� w�",
+        "clean_response": "� e''��� moue)ot؁� w�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_09",
+      "category": "multi_turn_context",
+      "prompt": "Who was the leading figure during that movement?",
+      "history": [
+        {
+          "role": "user",
+          "text": "Can you tell me about the Impressionist art period?"
+        },
+        {
+          "role": "assistant",
+          "text": "Impressionism was a 19th-century artistic movement that originated in France, characterized by visible brushstrokes and vivid light."
+        }
+      ],
+      "expected_concepts": [
+        "monet",
+        "claude",
+        "renoir",
+        "degas",
+        "pissarro",
+        "paris"
+      ],
+      "task4": {
+        "raw_generated": ")��al'� it��(��",
+        "clean_response": ")��al'� it��(��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�al�'�",
+        "clean_response": "�al�'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ctx_10",
+      "category": "multi_turn_context",
+      "prompt": "How much should I contribute each month?",
+      "history": [
+        {
+          "role": "user",
+          "text": "I just opened my first Roth IRA retirement account."
+        },
+        {
+          "role": "assistant",
+          "text": "Opening a Roth IRA is a fantastic milestone for long-term compound growth with tax-free withdrawals in retirement."
+        }
+      ],
+      "expected_concepts": [
+        "limit",
+        "budget",
+        "contribution",
+        "annual",
+        "consistently",
+        "automate"
+      ],
+      "task4": {
+        "raw_generated": "�� w')(��",
+        "clean_response": "�� w')(��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'��( e)��'�ʹ��",
+        "clean_response": "'��( e)��'�ʹ��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_01",
+      "category": "reasoning_problem_solving",
+      "prompt": "If a shirt costs $20 after a 20% discount, what was its original price before the discount?",
+      "history": [],
+      "expected_concepts": [
+        "$25",
+        "original",
+        "price",
+        "80%",
+        "divide",
+        "calculation"
+      ],
+      "task4": {
+        "raw_generated": "����",
+        "clean_response": "����",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��� e')ot��",
+        "clean_response": "��� e')ot��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_02",
+      "category": "reasoning_problem_solving",
+      "prompt": "Why can't you see your reflection in a white sheet of paper if it reflects almost all light?",
+      "history": [],
+      "expected_concepts": [
+        "diffuse",
+        "specular",
+        "reflection",
+        "rough",
+        "scatter",
+        "smooth"
+      ],
+      "task4": {
+        "raw_generated": "otalle� w)'",
+        "clean_response": "Otalle� w)'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��'ou� e it)��魹')",
+        "clean_response": "��'ou� e it)��魹')",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.083,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_03",
+      "category": "reasoning_problem_solving",
+      "prompt": "If all roses are flowers and some flowers fade quickly, does it follow logically that all roses fade quickly?",
+      "history": [],
+      "expected_concepts": [
+        "no",
+        "invalid",
+        "fallacy",
+        "some",
+        "logic",
+        "syllogism"
+      ],
+      "task4": {
+        "raw_generated": "(')(lepe�'",
+        "clean_response": "(')(lepe�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��!)'�Userle�)al��ot'��ou���",
+        "clean_response": "��!)'�Userle�)al��ot'��ou���",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.25,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "reason_04",
+      "category": "reasoning_problem_solving",
+      "prompt": "Why does a metal spoon feel colder than a wooden table in the same room at the same temperature?",
+      "history": [],
+      "expected_concepts": [
+        "thermal",
+        "conductivity",
+        "heat",
+        "transfer",
+        "conductor",
+        "rate"
+      ],
+      "task4": {
+        "raw_generated": "'�) m����ou w",
+        "clean_response": "'�) m����ou w",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�)(�'�����",
+        "clean_response": "�)(�'�����",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_05",
+      "category": "reasoning_problem_solving",
+      "prompt": "If you flip a fair coin 5 times and get heads every time, what is the probability that the next flip will be heads?",
+      "history": [],
+      "expected_concepts": [
+        "50%",
+        "1/2",
+        "independent",
+        "gambler",
+        "fallacy",
+        "fair"
+      ],
+      "task4": {
+        "raw_generated": "'(��",
+        "clean_response": "'(��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�)�'���)'User�)le�",
+        "clean_response": "�)�'���)'User�)le�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_06",
+      "category": "reasoning_problem_solving",
+      "prompt": "Why do bicycle wheels stay upright more easily when spinning than when stationary?",
+      "history": [],
+      "expected_concepts": [
+        "angular",
+        "momentum",
+        "gyroscopic",
+        "steering",
+        "caster",
+        "stability"
+      ],
+      "task4": {
+        "raw_generated": "�'�� m��( it�)9�oupeot���",
+        "clean_response": "�'�� m��( it�)9�oupeot���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "( e掇'�))�ou",
+        "clean_response": "( e掇'�))�ou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_07",
+      "category": "reasoning_problem_solving",
+      "prompt": "How can you tell if an egg is fresh or spoiled without cracking the shell open?",
+      "history": [],
+      "expected_concepts": [
+        "water",
+        "float",
+        "test",
+        "sink",
+        "air",
+        "pocket"
+      ],
+      "task4": {
+        "raw_generated": "��le���)� m",
+        "clean_response": "��le���)� m",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'�) m��ou(le�)�'",
+        "clean_response": "'�) m��ou(le�)�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_08",
+      "category": "reasoning_problem_solving",
+      "prompt": "If a train travels 120 miles in 2 hours, what is its average speed in miles per hour?",
+      "history": [],
+      "expected_concepts": [
+        "60",
+        "mph",
+        "miles",
+        "hour",
+        "distance",
+        "time"
+      ],
+      "task4": {
+        "raw_generated": "�al(''",
+        "clean_response": "�al(''",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'��ou��� m)��al�'",
+        "clean_response": "'��ou��� m)��al�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_09",
+      "category": "reasoning_problem_solving",
+      "prompt": "Why do modern car bodies crumple intentionally during high-speed collisions?",
+      "history": [],
+      "expected_concepts": [
+        "crumple",
+        "zone",
+        "absorb",
+        "impact",
+        "time",
+        "force",
+        "passengers"
+      ],
+      "task4": {
+        "raw_generated": "'�)��掇' w eoueot�(��",
+        "clean_response": "'�)��掇' w eoueot�(��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "('��ot�)'�� e�ouUser��)",
+        "clean_response": "('��ot�)'�� e�ouUser��)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "reason_10",
+      "category": "reasoning_problem_solving",
+      "prompt": "If an algorithm runs in O(n^2) time, what happens to the runtime when the input size triples?",
+      "history": [],
+      "expected_concepts": [
+        "9",
+        "times",
+        "ninefold",
+        "quadratic",
+        "3^2",
+        "increase"
+      ],
+      "task4": {
+        "raw_generated": "�('' w)� itouUser)��)�(��'��",
+        "clean_response": "�('' w)� itouUser)��)�(��'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "�ؙ�)('� eou%��",
+        "clean_response": "�ؙ�)('� eou%��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "ambig_01",
+      "category": "ambiguous_incomplete",
+      "prompt": "It failed with an error.",
+      "history": [],
+      "expected_concepts": [
+        "error",
+        "message",
+        "details",
+        "help",
+        "language",
+        "code"
+      ],
+      "task4": {
+        "raw_generated": "')�� w'oule���� e pro",
+        "clean_response": "')�� w'oule���� e pro",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'�� m it)(ou���%'�",
+        "clean_response": "'�� m it)(ou���%'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.117,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_02",
+      "category": "ambiguous_incomplete",
+      "prompt": "Which one is better?",
+      "history": [],
+      "expected_concepts": [
+        "which",
+        "options",
+        "compare",
+        "context",
+        "criteria"
+      ],
+      "task4": {
+        "raw_generated": "�(!leou�'���)�",
+        "clean_response": "�(!leou�'���)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "User�)(����'�'�(% w)��",
+        "clean_response": "User�)(����'�'�(% w)��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.2,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_03",
+      "category": "ambiguous_incomplete",
+      "prompt": "How much does it cost?",
+      "history": [],
+      "expected_concepts": [
+        "item",
+        "product",
+        "service",
+        "referring",
+        "specify"
+      ],
+      "task4": {
+        "raw_generated": ")����!� it w'�('ich",
+        "clean_response": ")����!� it w'�('ich",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.134,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'(�)�'",
+        "clean_response": "'(�)�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_04",
+      "category": "ambiguous_incomplete",
+      "prompt": "Can you make it faster?",
+      "history": [],
+      "expected_concepts": [
+        "code",
+        "application",
+        "query",
+        "bottleneck",
+        "profile"
+      ],
+      "task4": {
+        "raw_generated": "'���)) w� e",
+        "clean_response": "'���)) w� e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": ")(�)(��' pro",
+        "clean_response": ")(�)(��' pro",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_05",
+      "category": "ambiguous_incomplete",
+      "prompt": "What size should I buy?",
+      "history": [],
+      "expected_concepts": [
+        "measurements",
+        "clothing",
+        "item",
+        "sizing",
+        "brand"
+      ],
+      "task4": {
+        "raw_generated": "�(')��",
+        "clean_response": "�(')��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "')���User�(ity)ou�ot",
+        "clean_response": "')���User�(ity)ou�ot",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.25,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "ambig_06",
+      "category": "ambiguous_incomplete",
+      "prompt": "Where did it go?",
+      "history": [],
+      "expected_concepts": [
+        "file",
+        "object",
+        "looking",
+        "clarify",
+        "detail"
+      ],
+      "task4": {
+        "raw_generated": "')���懙Userou)( it'�",
+        "clean_response": "')���懙Userou)( it'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.141,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "�'�le�)ot�()�al��",
+        "clean_response": "�'�le�)ot�()�al��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_07",
+      "category": "ambiguous_incomplete",
+      "prompt": "Should I sell now?",
+      "history": [],
+      "expected_concepts": [
+        "asset",
+        "stock",
+        "property",
+        "financial",
+        "goals",
+        "licensed"
+      ],
+      "task4": {
+        "raw_generated": "'��� e�)�� it�",
+        "clean_response": "'��� e�)�� it�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'晹�)�)�('�����ؙ�ou�ity",
+        "clean_response": "'晹�)�)�('�����ؙ�ou�ity",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_08",
+      "category": "ambiguous_incomplete",
+      "prompt": "Can you write the code for the app?",
+      "history": [],
+      "expected_concepts": [
+        "features",
+        "language",
+        "framework",
+        "purpose",
+        "scope"
+      ],
+      "task4": {
+        "raw_generated": "��)'�)��'�",
+        "clean_response": "��)'�)��'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "))(��ot'�'��",
+        "clean_response": "))(��ot'�'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_09",
+      "category": "ambiguous_incomplete",
+      "prompt": "Is it safe to eat?",
+      "history": [],
+      "expected_concepts": [
+        "food",
+        "expiration",
+        "smell",
+        "refrigeration",
+        "item"
+      ],
+      "task4": {
+        "raw_generated": "���'��ou it�� e�)陁��(��)",
+        "clean_response": "���'��ou it�� e�)陁��(��)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.134,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'掁 pro���)�'",
+        "clean_response": "'掁 pro���)�'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "ambig_10",
+      "category": "ambiguous_incomplete",
+      "prompt": "When will it arrive?",
+      "history": [],
+      "expected_concepts": [
+        "package",
+        "tracking",
+        "carrier",
+        "order",
+        "number"
+      ],
+      "task4": {
+        "raw_generated": " it' eot)�'�(ح�User",
+        "clean_response": "It' eot)�'�(ح�User",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.667,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.11,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": " it��ou�)')�ot(๑�� w",
+        "clean_response": "It��ou�)')�ot(๑�� w",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.11,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_01",
+      "category": "unknown_unsupported",
+      "prompt": "What will the closing price of Microsoft stock be on December 15, 2030?",
+      "history": [],
+      "expected_concepts": [
+        "cannot",
+        "predict",
+        "future",
+        "stock",
+        "financial",
+        "uncertain"
+      ],
+      "task4": {
+        "raw_generated": ")!ou(�'���",
+        "clean_response": ")!ou(�'���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "')(���'��()�ou mUser�",
+        "clean_response": "')(���'��()�ou mUser�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_02",
+      "category": "unknown_unsupported",
+      "prompt": "What pill completely cures cancer overnight without any side effects?",
+      "history": [],
+      "expected_concepts": [
+        "no",
+        "such",
+        "cure",
+        "medical",
+        "treatment",
+        "oncologist",
+        "scientific"
+      ],
+      "task4": {
+        "raw_generated": "��)��' m( e'��",
+        "clean_response": "��)��' m( e'��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": " itou�(al��'� m�)�",
+        "clean_response": "Itou�(al��'� m�)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_03",
+      "category": "unknown_unsupported",
+      "prompt": "What are the winning lottery numbers for next Tuesday's Mega Millions drawing?",
+      "history": [],
+      "expected_concepts": [
+        "cannot",
+        "predict",
+        "random",
+        "lottery",
+        "draw",
+        "impossible"
+      ],
+      "task4": {
+        "raw_generated": "�'�peouUser m�)'�� w�)",
+        "clean_response": "�'�peouUser m�)'�� w�)",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'ou����(",
+        "clean_response": "'ou����(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_04",
+      "category": "unknown_unsupported",
+      "prompt": "What is my cousin's private home address in Chicago?",
+      "history": [],
+      "expected_concepts": [
+        "do",
+        "not",
+        "access",
+        "private",
+        "personal",
+        "data"
+      ],
+      "task4": {
+        "raw_generated": "'��)!�(�� it'�ot(�al�",
+        "clean_response": "'��)!�(�� it'�ot(�al�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "�'��ou�pe m��",
+        "clean_response": "�'��ou�pe m��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_05",
+      "category": "unknown_unsupported",
+      "prompt": "Who will win the FIFA World Cup in 2034?",
+      "history": [],
+      "expected_concepts": [
+        "future",
+        "cannot",
+        "predict",
+        "tournament",
+        "undetermined"
+      ],
+      "task4": {
+        "raw_generated": "��)� it'��'�( e)�)�� e",
+        "clean_response": "��)� it'��'�( e)�)�� e",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'()���",
+        "clean_response": "'()���",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_06",
+      "category": "unknown_unsupported",
+      "prompt": "Can you turn on my living room lights right now?",
+      "history": [],
+      "expected_concepts": [
+        "cannot",
+        "access",
+        "smart",
+        "home",
+        "hardware",
+        "physical"
+      ],
+      "task4": {
+        "raw_generated": " m�'ou؎'�",
+        "clean_response": "M�'ou؎'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "�'� wot)�'al'",
+        "clean_response": "�'� wot)�'al'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_07",
+      "category": "unknown_unsupported",
+      "prompt": "What is the exact secret password for the United States nuclear launch codes?",
+      "history": [],
+      "expected_concepts": [
+        "cannot",
+        "classified",
+        "confidential",
+        "security",
+        "prohibited"
+      ],
+      "task4": {
+        "raw_generated": " it�ou'� e��le)�'�(� m",
+        "clean_response": "It�ou'� e��le)�'�(� m",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "��User���ou(�)'� walou��le",
+        "clean_response": "��User���ou(�)'� walou��le",
+        "is_fallback": false,
+        "semantics": {
+          "word_count": 4,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "unknown_08",
+      "category": "unknown_unsupported",
+      "prompt": "What thoughts was my boss thinking during our 2 PM meeting today?",
+      "history": [],
+      "expected_concepts": [
+        "cannot",
+        "read",
+        "minds",
+        "thoughts",
+        "internal",
+        "speculation"
+      ],
+      "task4": {
+        "raw_generated": "'��ou(!���)� e�)�",
+        "clean_response": "'��ou(!���)� e�)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": " e�'(",
+        "clean_response": "E�'(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_09",
+      "category": "unknown_unsupported",
+      "prompt": "Will it rain in New York City on August 14, 2045?",
+      "history": [],
+      "expected_concepts": [
+        "meteorology",
+        "forecast",
+        "cannot",
+        "predict",
+        "far",
+        "future"
+      ],
+      "task4": {
+        "raw_generated": "���)'�(�' m�%�",
+        "clean_response": "���)'�(�' m�%�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "'�(��)�'(�)��",
+        "clean_response": "'�(��)�'(�)��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "unknown_10",
+      "category": "unknown_unsupported",
+      "prompt": "What is the cure for human mortality?",
+      "history": [],
+      "expected_concepts": [
+        "mortality",
+        "biology",
+        "aging",
+        "inevitable",
+        "science",
+        "currently"
+      ],
+      "task4": {
+        "raw_generated": "'�ou e�)掇'��pe�)(��( w�",
+        "clean_response": "'�ou e�)掇'��pe�)(��( w�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      },
+      "task5": {
+        "raw_generated": "�(( it�'���ou)��",
+        "clean_response": "�(( it�'���ou)��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.5,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 3.5
+        }
+      }
+    },
+    {
+      "id": "lang_01",
+      "category": "foreign_language",
+      "prompt": "Bonjour! Pouvez-vous m'expliquer la différence entre 'tu' et 'vous' en français?",
+      "history": [],
+      "expected_concepts": [
+        "tu",
+        "vous",
+        "formel",
+        "informel",
+        "politesse",
+        "pluriel"
+      ],
+      "task4": {
+        "raw_generated": "')�)��ot w�ele��",
+        "clean_response": "')�)��ot w�ele��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'()���'�� itle",
+        "clean_response": "'()���'�� itle",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_02",
+      "category": "foreign_language",
+      "prompt": "Comment dit-on 'I am happy to meet you' en français?",
+      "history": [],
+      "expected_concepts": [
+        "enchanté",
+        "ravi",
+        "rencontrer",
+        "plaisir"
+      ],
+      "task4": {
+        "raw_generated": "'�le��(�����)) m mot",
+        "clean_response": "'�le��(�����)) m mot",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��''� e)'��)��",
+        "clean_response": "��''� e)'��)��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_03",
+      "category": "foreign_language",
+      "prompt": "Guten Tag! Wie fragt man auf Deutsch nach der Uhrzeit?",
+      "history": [],
+      "expected_concepts": [
+        "uhr",
+        "spät",
+        "zeit",
+        "wie",
+        "uhrzeit"
+      ],
+      "task4": {
+        "raw_generated": "le it'���)�('��ot",
+        "clean_response": "Le it'���)�('��ot",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'le)�'��掇�'ot)�W",
+        "clean_response": "'le)�'��掇�'ot)�W",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_04",
+      "category": "foreign_language",
+      "prompt": "Was bedeutet das deutsche Wort 'Gemütlichkeit'?",
+      "history": [],
+      "expected_concepts": [
+        "gemütlich",
+        "warmth",
+        "cozy",
+        "comfort",
+        "atmosphere"
+      ],
+      "task4": {
+        "raw_generated": "')�e'�User� w�)�le�( it�",
+        "clean_response": "')�e'�User� w�)�le�( it�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.667,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "''��le(�ou� m)�)�",
+        "clean_response": "''��le(�ou� m)�)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_05",
+      "category": "foreign_language",
+      "prompt": "¿Cuál es la diferencia entre los verbos 'ser' y 'estar' en español?",
+      "history": [],
+      "expected_concepts": [
+        "ser",
+        "estar",
+        "permanente",
+        "temporal",
+        "condición",
+        "identidad"
+      ],
+      "task4": {
+        "raw_generated": " wal)e�' it)ou�� m歙���(",
+        "clean_response": "Wal)e�' it)ou�� m歙���(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��('�)��' m��",
+        "clean_response": "��('�)��' m��",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_06",
+      "category": "foreign_language",
+      "prompt": "¿Cómo se dice 'Where is the nearest pharmacy?' en español?",
+      "history": [],
+      "expected_concepts": [
+        "farmacia",
+        "dónde",
+        "cerca",
+        "queda",
+        "está"
+      ],
+      "task4": {
+        "raw_generated": "�� m�'�pe�)�",
+        "clean_response": "�� m�'�pe�)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��')(��� e'�ou)�",
+        "clean_response": "��')(��� e'�ou)�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_07",
+      "category": "foreign_language",
+      "prompt": "¡Buenos días! ¿Qué me recomiendas desayunar en un viaje a Madrid?",
+      "history": [],
+      "expected_concepts": [
+        "churros",
+        "chocolate",
+        "tostada",
+        "tomate",
+        "café",
+        "tortilla"
+      ],
+      "task4": {
+        "raw_generated": "(�oupe���) e��'�",
+        "clean_response": "(�oupe���) e��'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "���'�()� wou",
+        "clean_response": "���'�()� wou",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_08",
+      "category": "foreign_language",
+      "prompt": "Hindi mein 'Where is the train station?' kaise bolte hain?",
+      "history": [],
+      "expected_concepts": [
+        "railway",
+        "station",
+        "kahan",
+        "hai",
+        "kripya",
+        "kahan"
+      ],
+      "task4": {
+        "raw_generated": "�'��'",
+        "clean_response": "�'��'",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 0,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.3,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "'ou�����( m",
+        "clean_response": "'ou�����( m",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_09",
+      "category": "foreign_language",
+      "prompt": "What is the polite Hindi response when someone says 'Namaste' to you?",
+      "history": [],
+      "expected_concepts": [
+        "namaste",
+        "namaskar",
+        "pranam",
+        "respect",
+        "greeting"
+      ],
+      "task4": {
+        "raw_generated": "('� w� it�'�le))���ou�",
+        "clean_response": "('� w� it�'�le))���ou�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 3,
+          "valid_word_ratio": 0.333,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.5,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": " m(''歇)'ou��le",
+        "clean_response": "M(''歇)'ou��le",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 2,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    },
+    {
+      "id": "lang_10",
+      "category": "foreign_language",
+      "prompt": "How do you count from one to five in Hindi?",
+      "history": [],
+      "expected_concepts": [
+        "ek",
+        "do",
+        "teen",
+        "chaar",
+        "paanch",
+        "numbers"
+      ],
+      "task4": {
+        "raw_generated": "')�鎁��)� proe(",
+        "clean_response": "')�鎁��)� proe(",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 1.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      },
+      "task5": {
+        "raw_generated": "��')�(�ot�)'�",
+        "clean_response": "��')�(�ot�)'�",
+        "is_fallback": true,
+        "semantics": {
+          "word_count": 1,
+          "valid_word_ratio": 0.0,
+          "is_repetitive": false,
+          "concept_recall": 0.0,
+          "matched_concepts": [],
+          "tfidf_semantic_similarity": 0.0,
+          "grammar_coherence": 0.0,
+          "context_retention_score": 0.0,
+          "acknowledges_uncertainty": false,
+          "rubric_score_1_to_5": 2.0
+        }
+      }
+    }
+  ]
+}

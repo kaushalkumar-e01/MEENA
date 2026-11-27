@@ -79,7 +79,7 @@ interface MeenaStore {
   messages: Record<string, Message[]>;
   addMessage: (conversationId: string, message: Message) => void;
   updateLastMessage: (conversationId: string, content: string, isStreaming?: boolean) => void;
-  createNewConversation: () => string;
+  createNewConversation: (title?: string) => string;
   pinConversation: (id: string) => void;
   archiveConversation: (id: string) => void;
   deleteConversation: (id: string) => void;
@@ -121,48 +121,11 @@ export const useMeenaStore = create<MeenaStore>((set, get) => ({
     });
   },
 
-  conversations: [
-    {
-      id: 'conv-1',
-      title: 'Mindful Morning Reflections',
-      isPinned: true,
-      isArchived: false,
-      updatedAt: new Date().toISOString(),
-    },
-    {
-      id: 'conv-2',
-      title: 'Foreign Language Practice: French',
-      isPinned: false,
-      isArchived: false,
-      updatedAt: new Date(Date.now() - 3600000).toISOString(),
-    },
-    {
-      id: 'conv-3',
-      title: 'Evolved Transformer Architecture Notes',
-      isPinned: false,
-      isArchived: false,
-      updatedAt: new Date(Date.now() - 86400000).toISOString(),
-    }
-  ],
-  activeConversationId: 'conv-1',
+  conversations: [],
+  activeConversationId: null,
   setActiveConversationId: (id) => set({ activeConversationId: id }),
 
-  messages: {
-    'conv-1': [
-      {
-        id: 'msg-1',
-        role: 'user',
-        content: 'Hi MEENA, I want to take a pause and reflect on today before diving into work.',
-        createdAt: new Date(Date.now() - 120000).toISOString(),
-      },
-      {
-        id: 'msg-2',
-        role: 'assistant',
-        content: "Good morning! I'm glad you're choosing to begin your day with quiet intention. How are you feeling in this moment—both in your mind and body?",
-        createdAt: new Date(Date.now() - 60000).toISOString(),
-      }
-    ]
-  },
+  messages: {},
 
   addMessage: (conversationId, message) => set((state) => ({
     messages: {
@@ -183,11 +146,11 @@ export const useMeenaStore = create<MeenaStore>((set, get) => ({
     };
   }),
 
-  createNewConversation: () => {
+  createNewConversation: (title?: string) => {
     const id = `conv-${Date.now()}`;
     const newConv: Conversation = {
       id,
-      title: 'New Conversation',
+      title: title || 'New Conversation',
       isPinned: false,
       isArchived: false,
       isTemporary: false,

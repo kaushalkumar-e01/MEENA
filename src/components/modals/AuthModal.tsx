@@ -11,7 +11,8 @@ import {
   AlertCircle,
   Phone,
   KeyRound,
-  ShieldCheck
+  ShieldCheck,
+  X
 } from 'lucide-react';
 import { authService, UserProfile } from '@/lib/auth';
 
@@ -185,7 +186,18 @@ export function AuthModal({ isOpen, onSuccess, onClose }: AuthModalProps) {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm select-none">
-      <div className="w-full max-w-md bg-white dark:bg-[#1F191C] border border-[#E7DFD7] dark:border-[#382F34] rounded-2xl shadow-2xl p-6 sm:p-8 space-y-5 animate-in fade-in zoom-in-95 duration-200">
+      <div className="w-full max-w-md bg-white dark:bg-[#1F191C] border border-[#E7DFD7] dark:border-[#382F34] rounded-2xl shadow-2xl p-6 sm:p-8 space-y-5 animate-in fade-in zoom-in-95 duration-200 relative">
+        {/* Close Button */}
+        {onClose && (
+          <button
+            type="button"
+            onClick={onClose}
+            className="absolute top-4 right-4 p-1.5 rounded-full text-text-muted-light dark:text-text-muted-dark hover:bg-black/5 dark:hover:bg-white/5 transition"
+            aria-label="Close"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        )}
         {/* Brand Header */}
         <div className="text-center space-y-1.5">
           <div className="w-10 h-10 rounded-2xl bg-accent-100 dark:bg-accent-500/20 text-accent-500 flex items-center justify-center font-bold text-lg mx-auto shadow-sm">
@@ -372,6 +384,18 @@ export function AuthModal({ isOpen, onSuccess, onClose }: AuthModalProps) {
                   <span>Already have an account? <button onClick={() => { setTab('login'); setError(null); }} className="text-accent-600 font-medium hover:underline">Sign in</button></span>
                 )}
               </div>
+
+              {onClose && (
+                <div className="pt-1">
+                  <button
+                    type="button"
+                    onClick={onClose}
+                    className="text-xs text-text-muted-light dark:text-text-muted-dark hover:underline"
+                  >
+                    Continue as Guest
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         )}

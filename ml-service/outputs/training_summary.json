@@ -1,0 +1,37 @@
+{
+  "initial_train_loss": 8.345957587747012,
+  "final_train_loss": 7.844054614796358,
+  "final_val_loss": 7.9305,
+  "final_val_perplexity": 2780.82,
+  "final_val_token_accuracy": 4.09,
+  "epochs_completed": 3,
+  "training_duration_seconds": 228.22,
+  "device_used": "cpu",
+  "checkpoint_location": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\checkpoints\\checkpoint_best.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 8.346,
+      "val_loss": 8.1434,
+      "val_perplexity": 3440.52,
+      "val_token_accuracy": 4.01,
+      "checkpoint": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\checkpoints\\checkpoint_latest.pt"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 7.9994,
+      "val_loss": 7.97,
+      "val_perplexity": 2892.93,
+      "val_token_accuracy": 3.54,
+      "checkpoint": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\checkpoints\\checkpoint_latest.pt"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 7.8441,
+      "val_loss": 7.9305,
+      "val_perplexity": 2780.82,
+      "val_token_accuracy": 4.09,
+      "checkpoint": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\checkpoints\\checkpoint_latest.pt"
+    }
+  ]
+}

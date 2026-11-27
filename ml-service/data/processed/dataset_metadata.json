@@ -1,0 +1,25 @@
+{
+  "dataset_name": "oasst1_curated",
+  "source": "OpenAssistant OASST1 & Curated Open-Domain Dialogue Corpus",
+  "license": "Apache 2.0 / CC BY-NC-SA 4.0 compatible",
+  "total_conversations": 125,
+  "split_counts": {
+    "train": {
+      "conversations": 100,
+      "turns": 203,
+      "filepath": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\processed\\train.jsonl"
+    },
+    "validation": {
+      "conversations": 12,
+      "turns": 24,
+      "filepath": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\processed\\val.jsonl"
+    },
+    "test": {
+      "conversations": 13,
+      "turns": 27,
+      "filepath": "C:\\Users\\kaush\\Documents\\MEENA-Project\\ml-service\\data\\processed\\test.jsonl"
+    }
+  },
+  "max_seq_len": 128,
+  "random_seed": 42
+}
